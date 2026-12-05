@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="n0pD6bHw_JOOZw7_MTmZ">
-    <mxGraphModel dx="1689" dy="1026" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1609" dy="978" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -261,10 +261,10 @@
         <mxCell id="d-x9p1iTiIiJwjB_Bf3d-108" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;rotation=90;" value="Mux2-&amp;gt;1" vertex="1">
           <mxGeometry height="40" width="120" x="320" y="590" as="geometry" />
         </mxCell>
-        <mxCell id="d-x9p1iTiIiJwjB_Bf3d-109" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="priority11" vertex="1">
+        <mxCell id="d-x9p1iTiIiJwjB_Bf3d-109" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="priority01" vertex="1">
           <mxGeometry height="30" width="60" y="685" as="geometry" />
         </mxCell>
-        <mxCell id="d-x9p1iTiIiJwjB_Bf3d-110" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="priority10" vertex="1">
+        <mxCell id="d-x9p1iTiIiJwjB_Bf3d-110" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="priority00" vertex="1">
           <mxGeometry height="30" width="60" y="725" as="geometry" />
         </mxCell>
         <mxCell id="d-x9p1iTiIiJwjB_Bf3d-111" edge="1" parent="1" source="d-x9p1iTiIiJwjB_Bf3d-109" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="d-x9p1iTiIiJwjB_Bf3d-117">
