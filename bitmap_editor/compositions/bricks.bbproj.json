@@ -1,0 +1,48 @@
+{
+ "format": "bitmap-editor-project",
+ "version": 2,
+ "width": 32,
+ "height": 16,
+ "variants": {
+  "Brick": {
+   "layers": [
+    {
+     "name": "brick_background",
+     "asset": "brick_background",
+     "x": 0,
+     "y": 0,
+     "color": "#aa0000",
+     "visible": true,
+     "locked": false
+    },
+    {
+     "name": "brick_powerUp",
+     "asset": "brick_powerUp",
+     "x": 0,
+     "y": 0,
+     "color": "#ffff00",
+     "visible": true,
+     "locked": false
+    },
+    {
+     "name": "brick_broken",
+     "asset": "brick_broken",
+     "x": 0,
+     "y": 0,
+     "color": "#e74c3c",
+     "visible": true,
+     "locked": false
+    },
+    {
+     "name": "brick_full",
+     "asset": "brick_full",
+     "x": 0,
+     "y": 0,
+     "color": "#e74c3c",
+     "visible": true,
+     "locked": false
+    }
+   ]
+  }
+ }
+}
