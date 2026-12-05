@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="1GFq_PKeD4J99EOMOFjO">
-    <mxGraphModel dx="2485" dy="994" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2411" dy="948" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -77,9 +77,9 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="D6eg-NrPWiw3-z-k210G-88" connectable="0" parent="D6eg-NrPWiw3-z-k210G-86" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="isBroken" vertex="1">
+        <mxCell id="D6eg-NrPWiw3-z-k210G-88" connectable="0" parent="D6eg-NrPWiw3-z-k210G-86" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="isNotBroken" vertex="1">
           <mxGeometry relative="1" x="-0.9354" as="geometry">
-            <mxPoint x="17" y="-10" as="offset" />
+            <mxPoint x="37" y="-10" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="D6eg-NrPWiw3-z-k210G-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="BrickToDraw" vertex="1">
@@ -369,7 +369,7 @@
             <mxPoint x="-242" y="320" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="D6eg-NrPWiw3-z-k210G-80" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;rotation=90;" value="" vertex="1">
+        <mxCell id="D6eg-NrPWiw3-z-k210G-80" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;rotation=90;" value="Mux&lt;div&gt;2-&amp;gt;1&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="120" x="-405" y="435" as="geometry" />
         </mxCell>
         <mxCell id="D6eg-NrPWiw3-z-k210G-96" edge="1" parent="1" source="D6eg-NrPWiw3-z-k210G-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
