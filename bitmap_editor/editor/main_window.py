@@ -16,13 +16,15 @@ from editor.compose_canvas import ComposeCanvas
 from editor.document import Document
 from editor.gallery_panel import GalleryList, NewAssetDialog
 from editor.layer_panel import LayerPanel
+from editor.mif_dialog import MifExportDialog
 from editor.shortcuts import SHORTCUTS
 from editor.tools import TOOLS, PENCIL, ERASER, FILL, LINE, RECT, RECT_FILLED
 from exporters.bmp_exporter import export_bmp
 from exporters.hex_exporter import export_hex
 from exporters.image_exporter import export_image
 from exporters.layer_exporter import export_layer_masks, export_asset_mask
-from exporters.mif_exporter import export_mif
+from exporters.mask_package_exporter import export_mask_package
+from exporters.mif_exporter import export_mif, export_mask_mif
 from exporters.sv_exporter import export_brick_sv
 
 
@@ -43,6 +45,7 @@ class MainWindow(QMainWindow):
             project = Project.new_brick(self.gallery)
         self.doc = Document(project)                     # part 2: composition
         self.asset_doc = BitmapDocument(self.gallery)    # part 1: one drawing
+        self._mif_order, self._mif_checked, self._mif_pad = None, None, True   # remembered for the MIF dialog
         self.clipboard_bitmap = None                     # filled by Copy (either tab), used by Paste (editor only)
         self._scoped = {"editor": [], "composer": []}
         self._build_ui()
@@ -271,6 +274,8 @@ class MainWindow(QMainWindow):
         act(view, "tab_composer", lambda: self.tabs.setCurrentIndex(1))
 
         exp = self.menuBar().addMenu("E&xport")
+        act(exp, "export_mif", self.export_mif_masks)
+        act(exp, "export_masks", self.export_masks)
         act(exp, "export_sv", self.export_sv)
         plain(exp, "Layer masks + colors (.mem/.svh)...", self.export_layers)
         plain(exp, "Selected drawing as mask (.mem)...", self.export_asset)
@@ -588,6 +593,43 @@ class MainWindow(QMainWindow):
         try:
             export_brick_sv(self.doc.project, path)
             self.status.setText(f"Exported: {Path(path).name}")
+        except Exception as exc:
+            QMessageBox.critical(self, "Export failed", str(exc))
+
+    def export_mif_masks(self):
+        """Gallery drawings -> one boolean ROM (.mif): 1-bit words, HEX addresses, BIN data."""
+        dlg = MifExportDialog(self.gallery, self._mif_order, self._mif_checked, self._mif_pad, self)
+        accepted = []
+        dlg.accepted.connect(lambda: accepted.append(True))   # independent of exec()'s return type
+        dlg.exec()
+        if not accepted:
+            return
+        names = dlg.selected()
+        self._mif_order, self._mif_checked, self._mif_pad = dlg.order(), set(names), dlg.pad_pow2()
+        stem = names[0] if len(names) == 1 else "masks"
+        path, _ = QFileDialog.getSaveFileName(self, "Export mask ROM",
+                                              str(self.manager.output_dir / f"{stem}.mif"),
+                                              "Memory initialization file (*.mif)")
+        if not path:
+            return
+        try:
+            export_mask_mif([(n, self.gallery.get(n).bitmap) for n in names], path, self._mif_pad)
+            self.status.setText(f"Exported {len(names)} drawing(s): {Path(path).name}")
+        except Exception as exc:
+            QMessageBox.critical(self, "Export failed", str(exc))
+
+    def export_masks(self):
+        """All gallery drawings as constants of one SystemVerilog package (used by BitmapMask)."""
+        if self.asset_doc.dirty:
+            self.asset_doc.save()                    # export what is on screen
+        default = self.manager.root / "fpga" / "brick_masks_pkg.sv"
+        path, _ = QFileDialog.getSaveFileName(self, "Export mask package", str(default),
+                                              "SystemVerilog package (*.sv)")
+        if not path:
+            return
+        try:
+            export_mask_package(self.gallery, path)
+            self.status.setText(f"Exported {len(self.gallery.names())} masks: {Path(path).name}")
         except Exception as exc:
             QMessageBox.critical(self, "Export failed", str(exc))
 

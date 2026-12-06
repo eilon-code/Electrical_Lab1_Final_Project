@@ -27,6 +27,8 @@ SHORTCUTS = {
     "tab_composer":    ("Composer",                        ("Ctrl+2",), "all"),
     # export
     "export_sv":       ("Brick SystemVerilog module (.sv)...", ("Ctrl+E",), "all"),
+    "export_mif":      ("Mask ROM (.mif)...",              ("Ctrl+M",), "all"),
+    "export_masks":    ("Mask package for FPGA (.sv)...",  ("Ctrl+Shift+E",), "all"),
     # tools (editor tab)
     "tool_pencil":      ("Pencil",      ("P",),       "editor"),
     "tool_eraser":      ("Eraser",      ("E",),       "editor"),
