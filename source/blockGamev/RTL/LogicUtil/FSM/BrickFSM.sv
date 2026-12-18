@@ -1,6 +1,6 @@
 module BrickFSM (
     input  logic       clk,
-    input  logic       slowCLK,
+	 input  logic       slowTick,
     input  logic       resetN,
 	 input  logic[2:0]  brickStats,
     input  logic       collision,
@@ -40,7 +40,8 @@ module BrickFSM (
             state        <= ST_INIT;
             countdown_q  <= 4'd0;
             resetNClocks <= 1'b0;
-        end else begin
+        end
+		  else begin
             state        <= next_state;
             countdown_q  <= countdown_d;
             resetNClocks <= !resetClocks;
@@ -103,7 +104,7 @@ module BrickFSM (
                 enableDrawMark  = 1'b0;
                 enableCollision = 1'b0;
                 resetClocks     = 1'b0;
-                if (slowCLK) begin
+                if (slowTick) begin
                     countdown_d = countdown_q - 4'd1;
                     next_state  = ST_HAZARD_ON;
                 end
@@ -113,7 +114,7 @@ module BrickFSM (
                 enableDrawBrick = 1'b0;
                 enableCollision = 1'b0;
                 resetClocks     = 1'b0;
-                if (slowCLK) begin
+                if (slowTick) begin
                     if (countdown_q > 4'd1) begin
                         next_state = ST_HAZARD_OFF;
                     end else begin
@@ -128,7 +129,7 @@ module BrickFSM (
                 enableDrawMark  = 1'b0;
                 enableCollision = 1'b0;
                 resetClocks     = 1'b0;
-                if (slowCLK) begin
+                if (slowTick) begin
                     if (countdown_q > 4'd0) begin
                         countdown_d = countdown_q - 4'd1;
                     end else begin

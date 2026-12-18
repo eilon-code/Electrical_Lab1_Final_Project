@@ -864,7 +864,7 @@ agreement for further details.
 	(drawing
 		(rectangle (rect 16 16 144 64))
 	)
-	(annotation_block (parameter)(rect -232 1288 -50 1345))
+	(annotation_block (parameter)(rect -216 1280 -34 1337))
 )
 (symbol
 	(rect 496 360 744 600)
@@ -1194,7 +1194,7 @@ agreement for further details.
 	)
 )
 (symbol
-	(rect 136 1080 448 1304)
+	(rect 120 1080 432 1304)
 	(text "BrickModel" (rect 5 0 71 19)(font "Intel Clear" (font_size 8)))
 	(text "inst22" (rect 8 203 36 220)(font "Intel Clear" ))
 	(port
@@ -1443,10 +1443,10 @@ agreement for further details.
 	(drawing
 		(rectangle (rect 16 16 144 64))
 	)
-	(annotation_block (parameter)(rect -376 1072 -174 1129))
+	(annotation_block (parameter)(rect -440 1224 -238 1281))
 )
 (symbol
-	(rect -216 1632 -56 1712)
+	(rect -144 1632 16 1712)
 	(text "MyConstant" (rect 5 0 65 12)(font "Arial" ))
 	(text "inst29" (rect 8 64 36 81)(font "Intel Clear" ))
 	(port
@@ -1469,10 +1469,10 @@ agreement for further details.
 	(drawing
 		(rectangle (rect 16 16 144 64))
 	)
-	(annotation_block (parameter)(rect -176 1704 6 1761))
+	(annotation_block (parameter)(rect -104 1704 78 1761))
 )
 (symbol
-	(rect -352 1512 -72 1624)
+	(rect -344 1496 -64 1608)
 	(text "BrickCodeInitMatrix" (rect 5 0 100 12)(font "Arial" ))
 	(text "inst30" (rect 8 96 36 113)(font "Intel Clear" ))
 	(port
@@ -1531,10 +1531,10 @@ agreement for further details.
 	(drawing
 		(rectangle (rect 16 16 264 96))
 	)
-	(annotation_block (parameter)(rect -248 1408 14 1522))
+	(annotation_block (parameter)(rect -472 1608 -210 1722))
 )
 (symbol
-	(rect 144 1536 456 1744)
+	(rect 160 1432 472 1640)
 	(text "BrickMatrixModel" (rect 5 0 87 12)(font "Arial" ))
 	(text "inst23" (rect 8 192 36 209)(font "Intel Clear" ))
 	(port
@@ -1665,7 +1665,87 @@ agreement for further details.
 	(drawing
 		(rectangle (rect 16 16 296 192))
 	)
-	(annotation_block (parameter)(rect 240 1456 467 1551))
+	(annotation_block (parameter)(rect 288 1576 515 1671))
+)
+(symbol
+	(rect -104 1072 -40 1152)
+	(text "DFF" (rect 1 0 19 10)(font "Arial" (font_size 6)))
+	(text "inst12" (rect 3 68 31 85)(font "Intel Clear" ))
+	(port
+		(pt 32 80)
+		(input)
+		(text "CLRN" (rect 21 59 44 71)(font "Courier New" (bold)))
+		(text "CLRN" (rect 21 58 44 70)(font "Courier New" (bold)))
+		(line (pt 32 80)(pt 32 76))
+	)
+	(port
+		(pt 0 40)
+		(input)
+		(text "CLK" (rect 3 29 20 41)(font "Courier New" (bold))(invisible))
+		(text "CLK" (rect 3 29 20 41)(font "Courier New" (bold))(invisible))
+		(line (pt 0 40)(pt 12 40))
+	)
+	(port
+		(pt 0 24)
+		(input)
+		(text "D" (rect 14 20 19 32)(font "Courier New" (bold)))
+		(text "D" (rect 14 20 19 32)(font "Courier New" (bold)))
+		(line (pt 0 24)(pt 12 24))
+	)
+	(port
+		(pt 32 0)
+		(input)
+		(text "PRN" (rect 24 13 41 25)(font "Courier New" (bold)))
+		(text "PRN" (rect 24 11 41 23)(font "Courier New" (bold)))
+		(line (pt 32 4)(pt 32 0))
+	)
+	(port
+		(pt 64 24)
+		(output)
+		(text "Q" (rect 45 20 50 32)(font "Courier New" (bold)))
+		(text "Q" (rect 43 20 48 32)(font "Courier New" (bold)))
+		(line (pt 52 24)(pt 64 24))
+	)
+	(drawing
+		(line (pt 12 12)(pt 52 12))
+		(line (pt 12 68)(pt 52 68))
+		(line (pt 52 68)(pt 52 12))
+		(line (pt 12 68)(pt 12 12))
+		(line (pt 19 40)(pt 12 47))
+		(line (pt 12 32)(pt 20 40))
+		(circle (rect 28 4 36 12))
+		(circle (rect 28 68 36 76))
+	)
+)
+(symbol
+	(rect -88 1056 -56 1072)
+	(text "VCC" (rect 7 0 27 10)(font "Arial" (font_size 6)))
+	(text "inst13" (rect 3 5 31 22)(font "Intel Clear" )(invisible))
+	(port
+		(pt 16 16)
+		(output)
+		(text "1" (rect 19 7 24 19)(font "Courier New" (bold))(invisible))
+		(text "1" (rect 19 7 24 19)(font "Courier New" (bold))(invisible))
+		(line (pt 16 16)(pt 16 8))
+	)
+	(drawing
+		(line (pt 8 8)(pt 24 8))
+	)
+)
+(symbol
+	(rect -136 1128 -104 1144)
+	(text "VCC" (rect 7 0 27 10)(font "Arial" (font_size 6)))
+	(text "inst14" (rect 3 5 31 22)(font "Intel Clear" )(invisible))
+	(port
+		(pt 16 16)
+		(output)
+		(text "1" (rect 19 7 24 19)(font "Courier New" (bold))(invisible))
+		(text "1" (rect 19 7 24 19)(font "Courier New" (bold))(invisible))
+		(line (pt 16 16)(pt 16 8))
+	)
+	(drawing
+		(line (pt 8 8)(pt 24 8))
+	)
 )
 (connector
 	(pt 64 96)
@@ -2206,84 +2286,6 @@ agreement for further details.
 	(bus)
 )
 (connector
-	(text "keyPlus" (rect 63 1600 101 1617)(font "Intel Clear" ))
-	(pt 144 1616)
-	(pt 48 1616)
-)
-(connector
-	(text "resetN" (rect 63 1568 93 1585)(font "Intel Clear" ))
-	(pt 144 1584)
-	(pt 48 1584)
-)
-(connector
-	(text "clk" (rect 68 1552 82 1569)(font "Intel Clear" ))
-	(pt 144 1568)
-	(pt 48 1568)
-)
-(connector
-	(text "startOfFrame" (rect 64 1584 127 1601)(font "Intel Clear" ))
-	(pt 48 1600)
-	(pt 144 1600)
-)
-(connector
-	(text "BricksRGB[7..0]" (rect 472 1552 545 1569)(font "Intel Clear" ))
-	(pt 456 1568)
-	(pt 560 1568)
-	(bus)
-)
-(connector
-	(text "BrickCollisionRequest" (rect 468 1584 571 1601)(font "Intel Clear" ))
-	(pt 456 1600)
-	(pt 560 1600)
-)
-(connector
-	(text "BricksDrawingRequest" (rect 466 1568 572 1585)(font "Intel Clear" ))
-	(pt 560 1584)
-	(pt 456 1584)
-)
-(connector
-	(text "collision_Ball_Brick" (rect 54 1696 148 1713)(font "Intel Clear" ))
-	(pt 48 1712)
-	(pt 144 1712)
-)
-(connector
-	(text "pixelY[10..0]" (rect 56 1680 115 1697)(font "Intel Clear" ))
-	(pt 144 1696)
-	(pt 48 1696)
-	(bus)
-)
-(connector
-	(text "pixelX[10..0]" (rect 56 1664 115 1681)(font "Intel Clear" ))
-	(pt 144 1680)
-	(pt 48 1680)
-	(bus)
-)
-(connector
-	(pt 144 1648)
-	(pt 128 1648)
-	(bus)
-)
-(connector
-	(pt 128 1648)
-	(pt 128 1664)
-	(bus)
-)
-(connector
-	(pt -56 1664)
-	(pt 128 1664)
-	(bus)
-)
-(connector
-	(pt 128 1664)
-	(pt 144 1664)
-	(bus)
-)
-(connector
-	(pt 104 1192)
-	(pt 104 1208)
-	(bus)
-)
-(connector
 	(pt -16 1232)
 	(pt 0 1232)
 	(bus)
@@ -2294,51 +2296,197 @@ agreement for further details.
 	(bus)
 )
 (connector
-	(text "keyPlus" (rect 55 1144 93 1161)(font "Intel Clear" ))
-	(pt 136 1160)
-	(pt 40 1160)
+	(text "clk_50" (rect 19 40 50 57)(font "Intel Clear" ))
+	(pt -32 56)
+	(pt 64 56)
 )
 (connector
-	(text "resetN" (rect 55 1112 85 1129)(font "Intel Clear" ))
-	(pt 136 1128)
-	(pt 40 1128)
+	(pt -344 1560)
+	(pt -464 1560)
 )
 (connector
-	(text "clk" (rect 60 1096 74 1113)(font "Intel Clear" ))
-	(pt 136 1112)
-	(pt 40 1112)
+	(pt -464 1560)
+	(pt -464 1480)
 )
 (connector
-	(text "startOfFrame" (rect 56 1128 119 1145)(font "Intel Clear" ))
-	(pt 40 1144)
-	(pt 136 1144)
+	(pt -88 1480)
+	(pt -464 1480)
+)
+(connector
+	(pt -88 1480)
+	(pt -88 1392)
+)
+(connector
+	(text "clk" (rect -388 1512 -374 1529)(font "Intel Clear" ))
+	(pt -408 1528)
+	(pt -344 1528)
+)
+(connector
+	(text "BricksRGB[7..0]" (rect 488 1448 561 1465)(font "Intel Clear" ))
+	(pt 472 1464)
+	(pt 576 1464)
+	(bus)
+)
+(connector
+	(text "BrickCollisionRequest" (rect 484 1480 587 1497)(font "Intel Clear" ))
+	(pt 472 1496)
+	(pt 576 1496)
+)
+(connector
+	(text "BricksDrawingRequest" (rect 482 1464 588 1481)(font "Intel Clear" ))
+	(pt 576 1480)
+	(pt 472 1480)
+)
+(connector
+	(pt 32 1392)
+	(pt 32 1512)
+)
+(connector
+	(text "clk" (rect 84 1448 98 1465)(font "Intel Clear" ))
+	(pt 64 1464)
+	(pt 160 1464)
+)
+(connector
+	(text "resetN" (rect 79 1464 109 1481)(font "Intel Clear" ))
+	(pt 64 1480)
+	(pt 160 1480)
+)
+(connector
+	(text "startOfFrame" (rect 80 1480 143 1497)(font "Intel Clear" ))
+	(pt 64 1496)
+	(pt 160 1496)
+)
+(connector
+	(pt 32 1512)
+	(pt 160 1512)
+)
+(connector
+	(text "pixelX[10..0]" (rect 72 1560 131 1577)(font "Intel Clear" ))
+	(pt 64 1576)
+	(pt 160 1576)
+	(bus)
+)
+(connector
+	(text "pixelY[10..0]" (rect 72 1576 131 1593)(font "Intel Clear" ))
+	(pt 64 1592)
+	(pt 160 1592)
+	(bus)
+)
+(connector
+	(text "collision_Ball_Brick" (rect 70 1592 164 1609)(font "Intel Clear" ))
+	(pt 64 1608)
+	(pt 160 1608)
+)
+(connector
+	(pt 32 1544)
+	(pt 160 1544)
+	(bus)
+)
+(connector
+	(pt 32 1560)
+	(pt 160 1560)
+	(bus)
+)
+(connector
+	(pt -64 1528)
+	(pt 160 1528)
+	(bus)
+)
+(connector
+	(pt 32 1664)
+	(pt 16 1664)
+	(bus)
+)
+(connector
+	(pt 32 1544)
+	(pt 32 1560)
+	(bus)
+)
+(connector
+	(pt 32 1560)
+	(pt 32 1664)
+	(bus)
+)
+(connector
+	(text "keyPlus" (rect -161 1080 -123 1097)(font "Intel Clear" ))
+	(pt -104 1096)
+	(pt -168 1096)
+)
+(connector
+	(text "clk" (rect -156 1096 -142 1113)(font "Intel Clear" ))
+	(pt -168 1112)
+	(pt -104 1112)
+)
+(connector
+	(pt -72 1152)
+	(pt -72 1160)
+)
+(connector
+	(pt -72 1160)
+	(pt -120 1160)
+)
+(connector
+	(pt -120 1144)
+	(pt -120 1160)
+)
+(connector
+	(pt -40 1096)
+	(pt -16 1096)
+)
+(connector
+	(pt 104 1208)
+	(pt 104 1192)
+	(bus)
+)
+(connector
+	(text "resetN" (rect 39 1112 69 1129)(font "Intel Clear" ))
+	(pt 120 1128)
+	(pt 24 1128)
+)
+(connector
+	(text "clk" (rect 44 1096 58 1113)(font "Intel Clear" ))
+	(pt 120 1112)
+	(pt 24 1112)
+)
+(connector
+	(text "startOfFrame" (rect 40 1128 103 1145)(font "Intel Clear" ))
+	(pt 24 1144)
+	(pt 120 1144)
 )
 (connector
 	(pt -184 1176)
-	(pt 136 1176)
+	(pt 120 1176)
 	(bus)
 )
 (connector
 	(pt 104 1192)
-	(pt 136 1192)
+	(pt 120 1192)
 	(bus)
 )
 (connector
-	(text "pixelX[10..0]" (rect 48 1208 107 1225)(font "Intel Clear" ))
-	(pt 40 1224)
-	(pt 136 1224)
+	(text "pixelX[10..0]" (rect 32 1208 91 1225)(font "Intel Clear" ))
+	(pt 24 1224)
+	(pt 120 1224)
 	(bus)
 )
 (connector
-	(text "pixelY[10..0]" (rect 48 1224 107 1241)(font "Intel Clear" ))
-	(pt 40 1240)
-	(pt 136 1240)
+	(text "pixelY[10..0]" (rect 32 1224 91 1241)(font "Intel Clear" ))
+	(pt 24 1240)
+	(pt 120 1240)
 	(bus)
 )
 (connector
-	(text "collision_Ball_Brick" (rect 46 1240 140 1257)(font "Intel Clear" ))
-	(pt 40 1256)
-	(pt 136 1256)
+	(text "collision_Ball_Brick" (rect 30 1240 124 1257)(font "Intel Clear" ))
+	(pt 24 1256)
+	(pt 120 1256)
+)
+(connector
+	(pt -16 1160)
+	(pt 120 1160)
+)
+(connector
+	(pt -16 1096)
+	(pt -16 1160)
 )
 (connector
 	(pt 0 1208)
@@ -2347,49 +2495,29 @@ agreement for further details.
 )
 (connector
 	(pt 104 1208)
-	(pt 136 1208)
+	(pt 120 1208)
 	(bus)
 )
 (connector
-	(pt -72 1544)
-	(pt -8 1544)
-	(bus)
+	(text "keyPlus" (rect -145 1376 -107 1393)(font "Intel Clear" ))
+	(pt -152 1392)
+	(pt -88 1392)
 )
 (connector
-	(pt -8 1544)
-	(pt -8 1632)
-	(bus)
+	(pt -88 1392)
+	(pt 32 1392)
 )
 (connector
-	(pt 144 1632)
-	(pt -8 1632)
-	(bus)
-)
-(connector
-	(text "keyPlus" (rect -433 1560 -395 1577)(font "Intel Clear" ))
-	(pt -352 1576)
-	(pt -448 1576)
-)
-(connector
-	(text "resetN" (rect -433 1544 -403 1561)(font "Intel Clear" ))
-	(pt -352 1560)
-	(pt -448 1560)
-)
-(connector
-	(text "clk_50" (rect 19 40 50 57)(font "Intel Clear" ))
-	(pt -32 56)
-	(pt 64 56)
-)
-(connector
-	(text "clk_50" (rect -429 1528 -398 1545)(font "Intel Clear" ))
-	(pt -448 1544)
-	(pt -352 1544)
+	(text "resetN" (rect -393 1528 -363 1545)(font "Intel Clear" ))
+	(pt -344 1544)
+	(pt -408 1544)
 )
 (junction (pt 552 968))
 (junction (pt 1776 960))
 (junction (pt 1776 976))
-(junction (pt 128 1664))
 (junction (pt 104 1208))
+(junction (pt 32 1560))
+(junction (pt -88 1392))
 (text "Output to 7Seg" (rect 1136 928 1226 947)(font "Intel Clear" (font_size 8)))
 (text "\"Enter\"  is toggleX" (rect 312 256 437 276)(font "Intel Clear" (font_size 10)))
 (text "KEY \"8\"  is Y_direction" (rect 312 224 465 244)(font "Intel Clear" (font_size 10)))

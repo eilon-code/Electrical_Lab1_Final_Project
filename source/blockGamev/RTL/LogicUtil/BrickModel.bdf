@@ -473,133 +473,6 @@ agreement for further details.
 	)
 )
 (symbol
-	(rect 176 296 408 472)
-	(text "BrickFSM" (rect 5 0 52 12)(font "Arial" ))
-	(text "inst19" (rect 8 160 36 177)(font "Intel Clear" ))
-	(port
-		(pt 0 32)
-		(input)
-		(text "clk" (rect 0 0 14 12)(font "Arial" ))
-		(text "clk" (rect 21 27 35 39)(font "Arial" ))
-		(line (pt 0 32)(pt 16 32))
-	)
-	(port
-		(pt 0 48)
-		(input)
-		(text "slowCLK" (rect 0 0 42 12)(font "Arial" ))
-		(text "slowCLK" (rect 21 43 63 55)(font "Arial" ))
-		(line (pt 0 48)(pt 16 48))
-	)
-	(port
-		(pt 0 64)
-		(input)
-		(text "resetN" (rect 0 0 33 12)(font "Arial" ))
-		(text "resetN" (rect 21 59 54 71)(font "Arial" ))
-		(line (pt 0 64)(pt 16 64))
-	)
-	(port
-		(pt 0 80)
-		(input)
-		(text "brickStats[2..0]" (rect 0 0 75 12)(font "Arial" ))
-		(text "brickStats[2..0]" (rect 21 75 96 87)(font "Arial" ))
-		(line (pt 0 80)(pt 16 80)(line_width 3))
-	)
-	(port
-		(pt 0 96)
-		(input)
-		(text "collision" (rect 0 0 38 12)(font "Arial" ))
-		(text "collision" (rect 21 91 59 103)(font "Arial" ))
-		(line (pt 0 96)(pt 16 96))
-	)
-	(port
-		(pt 232 32)
-		(output)
-		(text "isBroken" (rect 0 0 42 12)(font "Arial" ))
-		(text "isBroken" (rect 176 27 218 39)(font "Arial" ))
-		(line (pt 232 32)(pt 216 32))
-	)
-	(port
-		(pt 232 48)
-		(output)
-		(text "enableDrawBrick" (rect 0 0 81 12)(font "Arial" ))
-		(text "enableDrawBrick" (rect 143 43 224 55)(font "Arial" ))
-		(line (pt 232 48)(pt 216 48))
-	)
-	(port
-		(pt 232 64)
-		(output)
-		(text "enableDrawMark" (rect 0 0 80 12)(font "Arial" ))
-		(text "enableDrawMark" (rect 144 59 224 71)(font "Arial" ))
-		(line (pt 232 64)(pt 216 64))
-	)
-	(port
-		(pt 232 80)
-		(output)
-		(text "enableDraw" (rect 0 0 56 12)(font "Arial" ))
-		(text "enableDraw" (rect 164 75 220 87)(font "Arial" ))
-		(line (pt 232 80)(pt 216 80))
-	)
-	(port
-		(pt 232 96)
-		(output)
-		(text "enableCollision" (rect 0 0 73 12)(font "Arial" ))
-		(text "enableCollision" (rect 150 91 223 103)(font "Arial" ))
-		(line (pt 232 96)(pt 216 96))
-	)
-	(port
-		(pt 232 112)
-		(output)
-		(text "resetNClocks" (rect 0 0 67 12)(font "Arial" ))
-		(text "resetNClocks" (rect 155 107 222 119)(font "Arial" ))
-		(line (pt 232 112)(pt 216 112))
-	)
-	(port
-		(pt 232 128)
-		(output)
-		(text "dropPowerUp" (rect 0 0 64 12)(font "Arial" ))
-		(text "dropPowerUp" (rect 157 123 221 135)(font "Arial" ))
-		(line (pt 232 128)(pt 216 128))
-	)
-	(drawing
-		(rectangle (rect 16 16 216 160))
-	)
-)
-(symbol
-	(rect -240 176 -80 256)
-	(text "ClockDivider" (rect 5 0 68 12)(font "Arial" ))
-	(text "inst51" (rect 8 64 36 81)(font "Intel Clear" ))
-	(port
-		(pt 0 32)
-		(input)
-		(text "clk" (rect 0 0 14 12)(font "Arial" ))
-		(text "clk" (rect 21 27 35 39)(font "Arial" ))
-		(line (pt 0 32)(pt 16 32))
-	)
-	(port
-		(pt 0 48)
-		(input)
-		(text "resetN" (rect 0 0 33 12)(font "Arial" ))
-		(text "resetN" (rect 21 43 54 55)(font "Arial" ))
-		(line (pt 0 48)(pt 16 48))
-	)
-	(port
-		(pt 160 32)
-		(output)
-		(text "slowTick" (rect 0 0 41 12)(font "Arial" ))
-		(text "slowTick" (rect 105 27 146 39)(font "Arial" ))
-		(line (pt 160 32)(pt 144 32))
-	)
-	(parameter
-		"Divisor"
-		"30"
-		""
-		(type "PARAMETER_SIGNED_DEC")	)
-	(drawing
-		(rectangle (rect 16 16 144 64))
-	)
-	(annotation_block (parameter)(rect -152 160 17 198))
-)
-(symbol
 	(rect -264 312 -24 456)
 	(text "BrickCodeDecoder" (rect 5 0 97 12)(font "Arial" ))
 	(text "inst" (rect 8 128 25 140)(font "Arial" ))
@@ -804,6 +677,133 @@ agreement for further details.
 		(rectangle (rect 16 16 256 240))
 	)
 )
+(symbol
+	(rect 176 296 408 472)
+	(text "BrickFSM" (rect 5 0 52 12)(font "Arial" ))
+	(text "inst3" (rect 8 160 30 177)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "clk" (rect 0 0 14 12)(font "Arial" ))
+		(text "clk" (rect 21 27 35 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "slowTick" (rect 0 0 41 12)(font "Arial" ))
+		(text "slowTick" (rect 21 43 62 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "resetN" (rect 0 0 33 12)(font "Arial" ))
+		(text "resetN" (rect 21 59 54 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "brickStats[2..0]" (rect 0 0 75 12)(font "Arial" ))
+		(text "brickStats[2..0]" (rect 21 75 96 87)(font "Arial" ))
+		(line (pt 0 80)(pt 16 80)(line_width 3))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "collision" (rect 0 0 38 12)(font "Arial" ))
+		(text "collision" (rect 21 91 59 103)(font "Arial" ))
+		(line (pt 0 96)(pt 16 96))
+	)
+	(port
+		(pt 232 32)
+		(output)
+		(text "isBroken" (rect 0 0 42 12)(font "Arial" ))
+		(text "isBroken" (rect 176 27 218 39)(font "Arial" ))
+		(line (pt 232 32)(pt 216 32))
+	)
+	(port
+		(pt 232 48)
+		(output)
+		(text "enableDrawBrick" (rect 0 0 81 12)(font "Arial" ))
+		(text "enableDrawBrick" (rect 143 43 224 55)(font "Arial" ))
+		(line (pt 232 48)(pt 216 48))
+	)
+	(port
+		(pt 232 64)
+		(output)
+		(text "enableDrawMark" (rect 0 0 80 12)(font "Arial" ))
+		(text "enableDrawMark" (rect 144 59 224 71)(font "Arial" ))
+		(line (pt 232 64)(pt 216 64))
+	)
+	(port
+		(pt 232 80)
+		(output)
+		(text "enableDraw" (rect 0 0 56 12)(font "Arial" ))
+		(text "enableDraw" (rect 164 75 220 87)(font "Arial" ))
+		(line (pt 232 80)(pt 216 80))
+	)
+	(port
+		(pt 232 96)
+		(output)
+		(text "enableCollision" (rect 0 0 73 12)(font "Arial" ))
+		(text "enableCollision" (rect 150 91 223 103)(font "Arial" ))
+		(line (pt 232 96)(pt 216 96))
+	)
+	(port
+		(pt 232 112)
+		(output)
+		(text "resetNClocks" (rect 0 0 67 12)(font "Arial" ))
+		(text "resetNClocks" (rect 155 107 222 119)(font "Arial" ))
+		(line (pt 232 112)(pt 216 112))
+	)
+	(port
+		(pt 232 128)
+		(output)
+		(text "dropPowerUp" (rect 0 0 64 12)(font "Arial" ))
+		(text "dropPowerUp" (rect 157 123 221 135)(font "Arial" ))
+		(line (pt 232 128)(pt 216 128))
+	)
+	(drawing
+		(rectangle (rect 16 16 216 160))
+	)
+)
+(symbol
+	(rect -224 176 -64 256)
+	(text "ClockDivider" (rect 5 0 68 12)(font "Arial" ))
+	(text "inst4" (rect 8 64 30 81)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "clk" (rect 0 0 14 12)(font "Arial" ))
+		(text "clk" (rect 21 27 35 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "resetN" (rect 0 0 33 12)(font "Arial" ))
+		(text "resetN" (rect 21 43 54 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 160 32)
+		(output)
+		(text "slowTick" (rect 0 0 41 12)(font "Arial" ))
+		(text "slowTick" (rect 105 27 146 39)(font "Arial" ))
+		(line (pt 160 32)(pt 144 32))
+	)
+	(parameter
+		"Divisor"
+		"30"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 144 64))
+	)
+	(annotation_block (parameter)(rect -136 160 33 198))
+)
 (connector
 	(pt 584 256)
 	(pt 584 296)
@@ -906,40 +906,6 @@ agreement for further details.
 	(pt 480 408)
 )
 (connector
-	(text "resetNClocks" (rect -326 208 -264 225)(font "Intel Clear" ))
-	(pt -336 224)
-	(pt -240 224)
-)
-(connector
-	(text "clk" (rect -294 328 -280 345)(font "Intel Clear" ))
-	(pt -304 344)
-	(pt -264 344)
-)
-(connector
-	(text "resetN" (rect -296 344 -266 361)(font "Intel Clear" ))
-	(pt -304 360)
-	(pt -264 360)
-)
-(connector
-	(pt -8 344)
-	(pt -24 344)
-	(bus)
-)
-(connector
-	(pt -8 256)
-	(pt -8 344)
-	(bus)
-)
-(connector
-	(pt -320 208)
-	(pt -320 152)
-)
-(connector
-	(pt -24 360)
-	(pt 8 360)
-	(bus)
-)
-(connector
 	(pt 32 568)
 	(pt 32 560)
 )
@@ -981,22 +947,6 @@ agreement for further details.
 	(pt -16 664)
 )
 (connector
-	(pt 80 328)
-	(pt 80 152)
-)
-(connector
-	(pt -80 208)
-	(pt 64 208)
-)
-(connector
-	(pt 64 344)
-	(pt 64 208)
-)
-(connector
-	(pt -240 208)
-	(pt -320 208)
-)
-(connector
 	(pt 488 512)
 	(pt 8 512)
 	(bus)
@@ -1009,61 +959,6 @@ agreement for further details.
 (connector
 	(pt 520 480)
 	(pt 40 480)
-	(bus)
-)
-(connector
-	(pt 176 328)
-	(pt 80 328)
-)
-(connector
-	(pt 176 344)
-	(pt 64 344)
-)
-(connector
-	(pt 24 408)
-	(pt -24 408)
-	(bus)
-)
-(connector
-	(pt 24 496)
-	(pt 24 408)
-	(bus)
-)
-(connector
-	(pt 40 392)
-	(pt 40 480)
-	(bus)
-)
-(connector
-	(pt -24 392)
-	(pt 40 392)
-	(bus)
-)
-(connector
-	(pt -24 376)
-	(pt 176 376)
-	(bus)
-)
-(connector
-	(pt 160 592)
-	(pt 160 392)
-)
-(connector
-	(pt 176 392)
-	(pt 160 392)
-)
-(connector
-	(pt -320 152)
-	(pt 80 152)
-)
-(connector
-	(pt 8 272)
-	(pt 8 360)
-	(bus)
-)
-(connector
-	(pt 8 360)
-	(pt 8 512)
 	(bus)
 )
 (connector
@@ -1090,11 +985,6 @@ agreement for further details.
 	(pt -480 240)
 )
 (connector
-	(text "SOP" (rect -395 136 -374 153)(font "Intel Clear" ))
-	(pt -408 152)
-	(pt -320 152)
-)
-(connector
 	(text "SOP" (rect -139 648 -118 665)(font "Intel Clear" ))
 	(pt -144 664)
 	(pt -64 664)
@@ -1109,22 +999,8 @@ agreement for further details.
 	(pt 1008 312)
 )
 (connector
-	(pt -264 376)
-	(pt -464 376)
-)
-(connector
 	(pt -528 256)
 	(pt -464 256)
-)
-(connector
-	(pt -264 392)
-	(pt -480 392)
-	(bus)
-)
-(connector
-	(pt -480 392)
-	(pt -480 272)
-	(bus)
 )
 (connector
 	(pt -528 272)
@@ -1137,41 +1013,13 @@ agreement for further details.
 	(bus)
 )
 (connector
-	(pt -496 288)
-	(pt -496 408)
-	(bus)
-)
-(connector
-	(pt -496 408)
-	(pt -264 408)
-	(bus)
-)
-(connector
 	(pt -528 304)
 	(pt -512 304)
 	(bus)
 )
 (connector
-	(pt -512 304)
-	(pt -512 424)
-	(bus)
-)
-(connector
-	(pt -512 424)
-	(pt -264 424)
-	(bus)
-)
-(connector
 	(pt -464 280)
 	(pt -448 280)
-)
-(connector
-	(pt -464 256)
-	(pt -464 280)
-)
-(connector
-	(pt -464 280)
-	(pt -464 376)
 )
 (connector
 	(text "resetN" (rect -376 280 -346 297)(font "Intel Clear" ))
@@ -1181,14 +1029,6 @@ agreement for further details.
 (connector
 	(pt -400 280)
 	(pt -344 280)
-)
-(connector
-	(pt 176 360)
-	(pt 32 360)
-)
-(connector
-	(pt 32 360)
-	(pt 32 288)
 )
 (connector
 	(pt -280 288)
@@ -1252,9 +1092,169 @@ agreement for further details.
 	(pt 1008 552)
 	(bus)
 )
+(connector
+	(pt 80 152)
+	(pt 80 328)
+)
+(connector
+	(pt 80 328)
+	(pt 176 328)
+)
+(connector
+	(pt 64 344)
+	(pt 176 344)
+)
+(connector
+	(pt 32 288)
+	(pt 32 360)
+)
+(connector
+	(pt 32 360)
+	(pt 176 360)
+)
+(connector
+	(text "clk" (rect -294 328 -280 345)(font "Intel Clear" ))
+	(pt -304 344)
+	(pt -264 344)
+)
+(connector
+	(text "resetN" (rect -296 344 -266 361)(font "Intel Clear" ))
+	(pt -304 360)
+	(pt -264 360)
+)
+(connector
+	(pt -8 344)
+	(pt -24 344)
+	(bus)
+)
+(connector
+	(pt -8 256)
+	(pt -8 344)
+	(bus)
+)
+(connector
+	(pt 8 360)
+	(pt -24 360)
+	(bus)
+)
+(connector
+	(pt 24 408)
+	(pt -24 408)
+	(bus)
+)
+(connector
+	(pt 24 496)
+	(pt 24 408)
+	(bus)
+)
+(connector
+	(pt 40 480)
+	(pt 40 392)
+	(bus)
+)
+(connector
+	(pt 40 392)
+	(pt -24 392)
+	(bus)
+)
+(connector
+	(pt -464 376)
+	(pt -264 376)
+)
+(connector
+	(pt -480 392)
+	(pt -264 392)
+	(bus)
+)
+(connector
+	(pt -480 272)
+	(pt -480 392)
+	(bus)
+)
+(connector
+	(pt -496 288)
+	(pt -496 408)
+	(bus)
+)
+(connector
+	(pt -496 408)
+	(pt -264 408)
+	(bus)
+)
+(connector
+	(pt -512 304)
+	(pt -512 424)
+	(bus)
+)
+(connector
+	(pt -512 424)
+	(pt -264 424)
+	(bus)
+)
+(connector
+	(pt -24 376)
+	(pt 176 376)
+	(bus)
+)
+(connector
+	(pt 8 272)
+	(pt 8 360)
+	(bus)
+)
+(connector
+	(pt 8 360)
+	(pt 8 512)
+	(bus)
+)
+(connector
+	(pt -464 256)
+	(pt -464 280)
+)
+(connector
+	(pt -464 280)
+	(pt -464 376)
+)
+(connector
+	(pt 160 592)
+	(pt 160 392)
+)
+(connector
+	(pt 160 392)
+	(pt 176 392)
+)
+(connector
+	(pt 64 208)
+	(pt -64 208)
+)
+(connector
+	(pt 64 344)
+	(pt 64 208)
+)
+(connector
+	(text "resetNClocks" (rect -310 208 -248 225)(font "Intel Clear" ))
+	(pt -320 224)
+	(pt -224 224)
+)
+(connector
+	(pt -320 152)
+	(pt -320 208)
+)
+(connector
+	(pt -320 208)
+	(pt -224 208)
+)
+(connector
+	(text "SOP" (rect -395 136 -374 153)(font "Intel Clear" ))
+	(pt -408 152)
+	(pt -320 152)
+)
+(connector
+	(pt -320 152)
+	(pt 80 152)
+)
 (junction (pt -320 152))
-(junction (pt 8 360))
 (junction (pt 80 592))
 (junction (pt -464 280))
 (junction (pt 904 328))
+(junction (pt 8 360))
 (text "Brick display bitmaps-masks" (rect 616 224 820 244)(font "Intel Clear" (font_size 10)(bold)))

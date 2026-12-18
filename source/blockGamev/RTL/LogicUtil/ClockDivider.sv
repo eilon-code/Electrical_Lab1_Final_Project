@@ -18,12 +18,15 @@ module ClockDivider #(
     always_ff @(posedge clk or negedge resetN) begin
         if (!resetN) begin
             cnt_q <= '0;
-        end else if (Divisor <= 1) begin
-            cnt_q <= '0;
-        end else if (cnt_q == MAX_VAL) begin
-            cnt_q <= '0;
-        end else begin
-            cnt_q <= cnt_q + {{(CNT_W-1){1'b0}}, 1'b1};
+        end
+		  else begin
+			  if (Divisor <= 1) begin
+					cnt_q <= '0;
+			  end else if (cnt_q == MAX_VAL) begin
+					cnt_q <= '0;
+			  end else begin
+					cnt_q <= cnt_q + {{(CNT_W-1){1'b0}}, 1'b1};
+			  end
         end
     end
 
