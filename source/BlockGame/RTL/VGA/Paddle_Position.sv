@@ -11,7 +11,7 @@ module Paddle_Position (
 );
 
 parameter logic [10:0] paddle_startX = 288;
-parameter logic [7:0] paddle_speed = 30;
+parameter logic [7:0] paddle_speed = 40;
 parameter logic [1:0] scaler = 3;
 parameter logic [10:0] paddle_borderDistance = 10;
 
