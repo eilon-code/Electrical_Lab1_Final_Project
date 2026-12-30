@@ -1,5 +1,5 @@
-Archive Project report for Lab1Demo
-Fri Dec 18 19:09:29 2026
+Restore Archived Project report for Lab1Demo
+Mon Dec 28 09:50:32 2026
 Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
 
 
@@ -7,9 +7,10 @@ Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
 ; Table of Contents ;
 ---------------------
   1. Legal Notice
-  2. Archive Project Summary
-  3. Archive Project Messages
-  4. Files Archived
+  2. Restore Archived Project Summary
+  3. Restore Archived Project Messages
+  4. Files Restored
+  5. Files Not Restored
 
 
 
@@ -33,46 +34,36 @@ agreement for further details.
 
 
 
-+----------------------------------------------------------------+
-; Archive Project Summary                                        ;
-+------------------------+---------------------------------------+
-; Archive Project Status ; Successful - Fri Dec 18 19:09:29 2026 ;
-; Revision Name          ; Lab1Demo                              ;
-; Top-level Entity Name  ; TOP_VGA_DEMO                          ;
-; Family                 ; Cyclone V                             ;
-+------------------------+---------------------------------------+
++-------------------------------------------------------------------------+
+; Restore Archived Project Summary                                        ;
++---------------------------------+---------------------------------------+
+; Restore Archived Project Status ; Successful - Mon Dec 28 09:50:32 2026 ;
+; Revision Name                   ; Lab1Demo                              ;
+; Top-level Entity Name           ; TOP_VGA_DEMO                          ;
+; Family                          ; Cyclone V                             ;
++---------------------------------+---------------------------------------+
 
 
-+--------------------------+
-; Archive Project Messages ;
-+--------------------------+
-Info: File Set 'Source control' contains:
-    Info: Project source and settings files
-    Info: Automatically detected source files
-Info: Archive will store files relative to the closest common parent directory
-Info (13213): Using common directory C:/Users/Eilon/Documents/Technion/CoursesMaterial/ElectricalLab1/project/Electrical_Lab1_Final_Project/source/blockGamev/
-Info: ----------------------------------------------------------
-Info: ----------------------------------------------------------
-Info: Generated archive 'C:/Users/Eilon/Documents/Technion/CoursesMaterial/ElectricalLab1/project/Electrical_Lab1_Final_Project/source/blockGamev/BlockGameV1.7.1.qar'
-Info: ----------------------------------------------------------
-Info: ----------------------------------------------------------
-Info: Generated report 'Lab1Demo.archive.rpt'
++-----------------------------------+
+; Restore Archived Project Messages ;
++-----------------------------------+
+Info: Successfully restored 'C:/Users/Eilon/Documents/Technion/CoursesMaterial/ElectricalLab1/project/Electrical_Lab1_Final_Project/source/blockgameV2.0.0.qar' into the 'C:/Users/Eilon/Documents/Technion/CoursesMaterial/ElectricalLab1/project/Electrical_Lab1_Final_Project/source/blockgameV/' directory
+Info: Generated report 'Lab1Demo.restore.rpt'
 Info (23030): Evaluation of Tcl script c:/intelfpga_lite/17.0/quartus/common/tcl/apps/qpm/qar.tcl was successful
 Info: Quartus Prime Shell was successful. 0 errors, 0 warnings
-    Info: Peak virtual memory: 4844 megabytes
-    Info: Processing ended: Fri Dec 18 19:09:29 2026
-    Info: Elapsed time: 00:00:02
+    Info: Peak virtual memory: 4825 megabytes
+    Info: Processing ended: Mon Dec 28 09:50:32 2026
+    Info: Elapsed time: 00:00:01
     Info: Total CPU time (on all processors): 00:00:01
 
 
 +--------------------------------------------------+
-; Files Archived                                   ;
+; Files Restored                                   ;
 +--------------------------------------------------+
 ; File Name                                        ;
 +--------------------------------------------------+
+; qar_info.json                                    ;
 ; ALL_HEXSS.bdf                                    ;
-; assignment_defaults.qdf                          ;
-; audio_codec_controller.QXP                       ;
 ; CLK_31P5.cmp                                     ;
 ; CLK_31P5.qip                                     ;
 ; CLK_31P5.sip                                     ;
@@ -81,37 +72,31 @@ Info: Quartus Prime Shell was successful. 0 errors, 0 warnings
 ; CLK_31P5/CLK_31P5_0002.qip                       ;
 ; CLK_31P5/CLK_31P5_0002.v                         ;
 ; CLK_31P5_sim/CLK_31P5.vo                         ;
-; constraints/DE10_Standard_Audio.sdc              ;
-; constraints/pin.tcl                              ;
-; db/stp1_auto_stripped.stp                        ;
 ; DE10_Standard_Audio.sdc                          ;
 ; KBDINTF.qxp                                      ;
 ; Lab1Demo.qpf                                     ;
 ; Lab1Demo.qsf                                     ;
 ; Lab1Demo_assignment_defaults.qdf                 ;
-; output_files/stp1.stp                            ;
-; paddleDraw.sv                                    ;
-; RTL/AUDIO/addr_counter.sv                        ;
 ; RTL/AUDIO/AUDIO.bdf                              ;
 ; RTL/AUDIO/JukeBox1.sv                            ;
-; RTL/AUDIO/melody_player_1.sv                     ;
 ; RTL/AUDIO/Mili_sec_counter.sv                    ;
-; RTL/AUDIO/prescaler.sv                           ;
 ; RTL/AUDIO/SinTable.sv                            ;
-; RTL/AUDIO/songs.mif                              ;
 ; RTL/AUDIO/ToneDecoder.sv                         ;
-; RTL/ball.mif                                     ;
-; RTL/brick_masks32x16.mif                         ;
+; RTL/AUDIO/addr_counter.sv                        ;
+; RTL/AUDIO/melody_player_1.sv                     ;
+; RTL/AUDIO/prescaler.sv                           ;
+; RTL/AUDIO/songs.mif                              ;
+; RTL/KEYBOARDX/TOP_KBD.bdf                        ;
 ; RTL/KEYBOARDX/keyPad_decoder.sv                  ;
 ; RTL/KEYBOARDX/random.sv                          ;
 ; RTL/KEYBOARDX/simple_up_counter.sv               ;
-; RTL/KEYBOARDX/TOP_KBD.bdf                        ;
 ; RTL/LogicUtil/AddParamSigned.sv                  ;
 ; RTL/LogicUtil/BrickMatrixModel.sv                ;
 ; RTL/LogicUtil/BrickModel.bdf                     ;
 ; RTL/LogicUtil/ClockDivider.sv                    ;
 ; RTL/LogicUtil/FSM/BrickCodeDecoder.sv            ;
 ; RTL/LogicUtil/FSM/BrickFSM.sv                    ;
+; RTL/LogicUtil/FSM/DataAccumulation.bdf           ;
 ; RTL/LogicUtil/HitDetection/HitDetectionMatrix.sv ;
 ; RTL/LogicUtil/HitDetection/HitDetectionRect.sv   ;
 ; RTL/LogicUtil/MUX/Mux4x1_8bit.sv                 ;
@@ -123,38 +108,56 @@ Info: Quartus Prime Shell was successful. 0 errors, 0 warnings
 ; RTL/LogicUtil/PriorityMuxer/priority8.bdf        ;
 ; RTL/LogicUtil/Random/BrickCodeInitMatrix.sv      ;
 ; RTL/LogicUtil/UI/BitmapMask.sv                   ;
-; RTL/LogicUtil/UI/brick_masks_mif_pkg.sv          ;
 ; RTL/LogicUtil/UI/BrickColorPalette.sv            ;
 ; RTL/LogicUtil/UI/BrickMasks.sv                   ;
 ; RTL/LogicUtil/UI/BrickPixelColorDecoder.bdf      ;
 ; RTL/LogicUtil/UI/BrickPixelColorMux.bdf          ;
 ; RTL/LogicUtil/UI/BrickUI_Logic.bdf               ;
 ; RTL/LogicUtil/UI/PixelOffsetCalc.sv              ;
+; RTL/LogicUtil/UI/brick_masks_mif_pkg.sv          ;
 ; RTL/Seg7/SEG7.SV                                 ;
-; RTL/VGA/back_ground_draw.sv                      ;
 ; RTL/VGA/Ball_Block_T.bdf                         ;
-; RTL/VGA/ball_move.sv                             ;
-; RTL/VGA/ballBitMap.sv                            ;
-; RTL/VGA/game_controller.sv                       ;
 ; RTL/VGA/HART_DISPLAY.bdf                         ;
 ; RTL/VGA/HartsMatrixBitMap.sv                     ;
 ; RTL/VGA/MyConstant.sv                            ;
 ; RTL/VGA/NumbersBitMap.sv                         ;
-; RTL/VGA/objects_mux.sv                           ;
+; RTL/VGA/PaddleBitMap.sv                          ;
 ; RTL/VGA/Paddle_Block_T.bdf                       ;
 ; RTL/VGA/Paddle_Draw.sv                           ;
 ; RTL/VGA/Paddle_LengthTimer.sv                    ;
 ; RTL/VGA/Paddle_Position.sv                       ;
-; RTL/VGA/PaddleBitMap.sv                          ;
-; RTL/VGA/paddlePosition.sv                        ;
 ; RTL/VGA/Smiley_Block_T.bdf                       ;
-; RTL/VGA/smiley_move.sv                           ;
-; RTL/VGA/smileyBitMap.sv                          ;
-; RTL/VGA/square_Hart_object.sv                    ;
-; RTL/VGA/square_object.sv                         ;
 ; RTL/VGA/TOP_VGA_DEMO.bdf                         ;
 ; RTL/VGA/VGA_Controller.sv                        ;
+; RTL/VGA/back_ground_draw.sv                      ;
+; RTL/VGA/ballBitMap.sv                            ;
+; RTL/VGA/ball_move.sv                             ;
+; RTL/VGA/game_controller.sv                       ;
+; RTL/VGA/objects_mux.sv                           ;
+; RTL/VGA/paddlePosition.sv                        ;
+; RTL/VGA/smileyBitMap.sv                          ;
+; RTL/VGA/smiley_move.sv                           ;
+; RTL/VGA/square_Hart_object.sv                    ;
+; RTL/VGA/square_object.sv                         ;
 ; RTL/VGA_BG.mif                                   ;
+; RTL/ball.mif                                     ;
+; RTL/brick_masks32x16.mif                         ;
+; assignment_defaults.qdf                          ;
+; audio_codec_controller.QXP                       ;
+; constraints/DE10_Standard_Audio.sdc              ;
+; constraints/pin.tcl                              ;
+; db/stp1_auto_stripped.stp                        ;
+; output_files/Chain1.cdf                          ;
+; output_files/Chain2.cdf                          ;
+; output_files/stp1.stp                            ;
+; paddleDraw.sv                                    ;
 +--------------------------------------------------+
+
+
++--------------------+
+; Files Not Restored ;
++--------------------+
+; File Name          ;
++--------------------+
 
 

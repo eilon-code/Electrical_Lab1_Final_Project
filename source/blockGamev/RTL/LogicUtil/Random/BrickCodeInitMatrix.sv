@@ -12,7 +12,7 @@ module BrickCodeInitMatrix #(
 ) (
     input  logic                              clk,
     input  logic                              resetN,
-    input  logic                              load,
+    input  logic                              loadN,
     output logic [(M*N*CODE_W)-1:0]           brickCodeInitBus
 );
 
@@ -20,7 +20,7 @@ module BrickCodeInitMatrix #(
 
     logic [RNG_W-1:0] lfsr_q, lfsr_next;
     logic [RNG_W-1:0] sampled_q;
-    logic             load_q;
+    logic             loadN_q;
     logic             load_rise;
     logic             fb;
 
@@ -28,17 +28,17 @@ module BrickCodeInitMatrix #(
     always_comb begin
         fb        = lfsr_q[15] ^ lfsr_q[13] ^ lfsr_q[12] ^ lfsr_q[10];
         lfsr_next = {lfsr_q[RNG_W-2:0], fb};
-        load_rise = load && !load_q;
+        load_rise = !loadN && loadN_q;
     end
 
     always_ff @(posedge clk or negedge resetN) begin
         if (!resetN) begin
             lfsr_q    <= SEED;
-            load_q    <= 1'b0;
+            loadN_q    <= 1'b1;
             sampled_q <= SEED;
         end else begin
             lfsr_q <= lfsr_next;
-            load_q <= load;
+            loadN_q <= loadN;
 
             if (load_rise) begin
                 sampled_q <= lfsr_next;

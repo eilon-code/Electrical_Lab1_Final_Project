@@ -16,7 +16,10 @@ module ball_move	(
 					input	 logic Y_direction_key,   //move Y Up   
 					input	 logic toggle_x_key,      //toggle X   
 					input  logic collision,         //collision if smiley hits an object
-					input  logic [2:0] HitEdgeCode, 
+					input  logic [2:0] HitEdgeCode,
+					input  logic [10:0] paddleX,
+					input  logic [10:0] paddleY,
+					input  logic launchBall,
 					output logic signed 	[10:0] topLeftX, // output the top left corner 
 					output logic signed	[10:0] topLeftY  // can be negative , if the object is partliy outside 
 					
@@ -68,7 +71,7 @@ enum  logic [2:0] {IDLE_ST,         	// initial state
 						 MOVE_ST, 				// moving no colision 
 						 START_OF_FRAME_ST, 	          // startOfFrame activity-after all data collected 
 						 POSITION_CHANGE_ST, // position interpolate 
-						 POSITION_LIMITS_ST  // check if inside the frame  
+						 POSITION_LIMITS_ST  // check if inside the frame   
 						}  SM_Motion ;
 
 int Xspeed  ; // speed    
@@ -109,13 +112,17 @@ begin : fsm_sync_proc
 			IDLE_ST: begin
 		//------------
 		
-				Xspeed  <= INITIAL_X_SPEED ; 
-				Yspeed  <= INITIAL_Y_SPEED  ; 
-				Xposition <= INITIAL_X*FIXED_POINT_MULTIPLIER; 
-				Yposition <= INITIAL_Y*FIXED_POINT_MULTIPLIER; 
+				Xspeed  <= 0; 
+				Yspeed  <= 0; 
+				Xposition <= (paddleX - (OBJECT_WIDTH_X >> 1)) * FIXED_POINT_MULTIPLIER; 
+				Yposition <= (paddleY - OBJECT_HIGHT_Y - 1) * FIXED_POINT_MULTIPLIER; 
 
-				if (startOfFrame) 
+				if (startOfFrame && launchBall) begin
+					Xspeed  <= INITIAL_X_SPEED; 
+					Yspeed  <= INITIAL_Y_SPEED;
+					Yposition <= Yposition - 2 * FIXED_POINT_MULTIPLIER;
 					SM_Motion <= MOVE_ST ;
+				end
  	
 			end
 	
@@ -163,12 +170,12 @@ begin : fsm_sync_proc
 	
 					TOP+RIGHT, LEFT+BOTTOM, TOP+LEFT, BOTTOM+RIGHT :  // two sides - corner 
 					begin
-							 //Yspeed <= 0-Yspeed ;
-		 if ( Yspeed > 0)
+							 Yspeed <= 0-Yspeed ;
+		 /*if ( Yspeed > 0)
               Yspeed <= 1-Yspeed ;
 			else 	 
 		         Yspeed <= -(1+Yspeed );	
-				          Xspeed <= 0-Xspeed ;
+				          Xspeed <= 0-Xspeed ;*/
 					end
 					LEFT, TOP+RIGHT+BOTTOM : // left side or cavity  
 					begin
@@ -228,12 +235,17 @@ begin : fsm_sync_proc
 						Xposition <= x_FRAME_RIGHT ; 
 		if (Yposition < y_FRAME_TOP) 
 						Yposition <= y_FRAME_TOP ; 
-		if (Yposition > y_FRAME_BOTTOM) 
-						Yposition <= y_FRAME_BOTTOM ; 
-
+		/*if (Yposition > y_FRAME_BOTTOM)
+						Yposition <= y_FRAME_BOTTOM ; */
+			
+			if (Yposition > y_FRAME_BOTTOM) //reset ball
+				SM_Motion <= IDLE_ST;
+			
+			else
 				SM_Motion <= MOVE_ST ; 
 			
 			end
+				
 		
 		endcase  // case 
 

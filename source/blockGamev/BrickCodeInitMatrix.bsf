@@ -41,8 +41,8 @@ agreement for further details.
 	(port
 		(pt 0 64)
 		(input)
-		(text "load" (rect 0 0 15 12)(font "Arial" ))
-		(text "load" (rect 21 59 36 71)(font "Arial" ))
+		(text "loadN" (rect 0 0 22 12)(font "Arial" ))
+		(text "loadN" (rect 21 59 43 71)(font "Arial" ))
 		(line (pt 0 64)(pt 16 64)(line_width 1))
 	)
 	(port

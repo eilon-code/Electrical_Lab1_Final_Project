@@ -1,6 +1,6 @@
 module BrickFSM (
     input  logic       clk,
-	 input  logic       slowTick,
+    input  logic       slowCLK,
     input  logic       resetN,
 	 input  logic[2:0]  brickStats,
     input  logic       collision,
@@ -11,7 +11,9 @@ module BrickFSM (
     output logic       enableDraw,
     output logic       enableCollision,
     output logic       resetNClocks,
-    output logic       dropPowerUp
+    output logic       dropPowerUp,
+	 output logic		  destroyedFull,
+	 output logic		  destroyedHalf
 );
 
 	 
@@ -19,7 +21,6 @@ module BrickFSM (
 	 assign isAlive = brickStats[2];
 	 assign hasSecondLife = brickStats[1];
 	 assign hasPowerUp = brickStats[0];
-	 
 	 
     typedef enum logic [2:0] {
         ST_INIT,
@@ -40,8 +41,7 @@ module BrickFSM (
             state        <= ST_INIT;
             countdown_q  <= 4'd0;
             resetNClocks <= 1'b0;
-        end
-		  else begin
+        end else begin
             state        <= next_state;
             countdown_q  <= countdown_d;
             resetNClocks <= !resetClocks;
@@ -57,8 +57,10 @@ module BrickFSM (
         enableDrawBrick = 1'b1;
         enableDrawMark  = 1'b1;
         enableCollision = 1'b1;
-        dropPowerUp     = 1'b0;
         resetClocks     = 1'b1;
+		  dropPowerUp     = 1'b0;
+		  destroyedFull	= 1'b0;
+		  destroyedHalf	= 1'b0;
 
         unique case (state)
             ST_INIT: begin
@@ -71,14 +73,14 @@ module BrickFSM (
 
             ST_FULL: begin
                 if (collision) begin
+						destroyedFull = 1'b1;
+						resetClocks = 1'b0;
 						if (hasSecondLife) begin
 						  countdown_d = 4'd1;
-                    resetClocks = 1'b0;
 						  next_state  = ST_BROKEN;
 						 end
 						 else begin
 							countdown_d = 4'd1;
-							resetClocks = 1'b0;
 							next_state  = ST_DEMOLISHED;
 						 end
                 end
@@ -88,14 +90,17 @@ module BrickFSM (
             ST_BROKEN: begin
                 isBroken = 1'b1;
 					 enableDrawMark  = hasPowerUp;
-                if (collision && hasPowerUp) begin
+                if (collision) begin
+						destroyedHalf = 1'b1;
+						resetClocks = 1'b0;
+						if (hasPowerUp) begin
                     countdown_d = 4'd3;
-                    resetClocks = 1'b0;
 						  next_state  = ST_HAZARD_OFF;
-                end else if (collision && !hasPowerUp) begin
+						end
+						else begin
                     countdown_d = 4'd1;
-                    resetClocks = 1'b0;
 						  next_state  = ST_DEMOLISHED;
+						end
                 end
             end
 
@@ -104,7 +109,7 @@ module BrickFSM (
                 enableDrawMark  = 1'b0;
                 enableCollision = 1'b0;
                 resetClocks     = 1'b0;
-                if (slowTick) begin
+                if (slowCLK) begin
                     countdown_d = countdown_q - 4'd1;
                     next_state  = ST_HAZARD_ON;
                 end
@@ -114,7 +119,7 @@ module BrickFSM (
                 enableDrawBrick = 1'b0;
                 enableCollision = 1'b0;
                 resetClocks     = 1'b0;
-                if (slowTick) begin
+                if (slowCLK) begin
                     if (countdown_q > 4'd1) begin
                         next_state = ST_HAZARD_OFF;
                     end else begin
@@ -129,7 +134,7 @@ module BrickFSM (
                 enableDrawMark  = 1'b0;
                 enableCollision = 1'b0;
                 resetClocks     = 1'b0;
-                if (slowTick) begin
+                if (slowCLK) begin
                     if (countdown_q > 4'd0) begin
                         countdown_d = countdown_q - 4'd1;
                     end else begin

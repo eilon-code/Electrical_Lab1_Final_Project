@@ -5,15 +5,15 @@
 // Bottom 2 outputs are packed into buses of size M*N (1 bit and 2 bits/brick).
 // ---------------------------------------------------------------------------
 module BrickMatrixModel #(
-    parameter int          M       = 4,
-    parameter int          N       = 8,
+    parameter int          M       = 5,
+    parameter int          N       = 7,
     parameter logic [10:0] STEP_X  = 11'd64, // horizontal pitch between bricks
-    parameter logic [10:0] STEP_Y  = 11'd24  // vertical pitch between bricks
+    parameter logic [10:0] STEP_Y  = 11'd32  // vertical pitch between bricks
 ) (
     input  logic                 clk,
     input  logic                 resetN,
-    input  logic                 SOP,
-    input  logic                 load,
+    input  logic                 SOF,
+    input  logic                 loadN,
     input  logic [(M*N*7)-1:0]   BrickCodeInitBus,
     input  logic [10:0]          LeftX,
     input  logic [10:0]          TopY,
@@ -24,6 +24,8 @@ module BrickMatrixModel #(
     output logic [7:0]           BricksRGB,
     output logic                 BrickDrawingRequest,
     output logic                 BrickCollisionRequest,
+	 output logic [(M*N)-1:0]     ScoreShutterFull,
+	 output logic [(M*N)-1:0]     ScoreShutterHalf,
     output logic [(M*N)-1:0]     DropPowerUp,
     output logic [(2*M*N)-1:0]   PowerUpCode
 );
@@ -33,7 +35,9 @@ module BrickMatrixModel #(
     logic [7:0]         cell_rgb       [0:NUM_BRICKS-1];
     logic               cell_draw_req  [0:NUM_BRICKS-1];
     logic               cell_col_req   [0:NUM_BRICKS-1];
-    logic               cell_drop_pu   [0:NUM_BRICKS-1];
+	 logic               cell_shutter_f [0:NUM_BRICKS-1];
+	 logic               cell_shutter_h [0:NUM_BRICKS-1];
+	 logic               cell_drop_pu   [0:NUM_BRICKS-1];
     logic [1:0]         cell_pu_code   [0:NUM_BRICKS-1];
 
     genvar r, c;
@@ -55,8 +59,8 @@ module BrickMatrixModel #(
                 BrickModel u_brick (
                     .clk                    (clk),
                     .resetN                 (resetN),
-                    .SOP                    (SOP),
-                    .load                   (load),
+                    .SOF                    (SOF),
+                    .loadN                   (loadN),
                     .BrickCode              (brick_code_init),
                     .LeftX                  (brick_left_x),
                     .TopY                   (brick_top_y),
@@ -66,6 +70,8 @@ module BrickMatrixModel #(
                     .BricksRGB              (cell_rgb[IDX]),
                     .BrickDrawingRequest    (cell_draw_req[IDX]),
                     .BrickCollisionRequest  (cell_col_req[IDX]),
+						  .destroyedFull			  (cell_shutter_f[IDX]),
+						  .destroyedHalf			  (cell_shutter_h[IDX]),
                     .DropPowerUp            (cell_drop_pu[IDX]),
                     .PowerUpCode            (cell_pu_code[IDX])
                 );
@@ -82,6 +88,8 @@ module BrickMatrixModel #(
             BricksRGB             = BricksRGB | cell_rgb[i];
             BrickDrawingRequest   = BrickDrawingRequest | cell_draw_req[i];
             BrickCollisionRequest = BrickCollisionRequest | cell_col_req[i];
+				ScoreShutterFull[i]	 = cell_shutter_f[i];
+				ScoreShutterHalf[i]	 = cell_shutter_h[i];
             DropPowerUp[i]        = cell_drop_pu[i];
             PowerUpCode[2*i +: 2] = cell_pu_code[i];
         end

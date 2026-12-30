@@ -12,6 +12,6 @@ module Paddle_LengthTimer (
 						output logic [10:0] length
 );
 
-assign length = 11'd100;
+assign length = 11'd63;
 
 endmodule

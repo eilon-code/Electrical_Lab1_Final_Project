@@ -20,7 +20,8 @@ module	VGA_Controller	(	//	Host Side
 					
 						//	Control Signal
 					input		logic	clk,
-					input		logic	resetN	);
+					input		logic	resetN,
+					input 	logic enableLogicN);
 
 //	Internal Registers
 logic			[10:0]	H_Cont;
@@ -131,6 +132,6 @@ end
 
 
 
-assign startOfFrame	= !oVGA_VS && VGA_VS_d;// generating a short pulse ;
+assign startOfFrame	= (!enableLogicN) && (!oVGA_VS && VGA_VS_d);// generating a short pulse ;
 
 endmodule

@@ -6,7 +6,7 @@ JedecChain;
 	P ActionCode(Ign)
 		Device PartName(5CSXFC6D6) MfrSpec(OpMask(0));
 	P ActionCode(Cfg)
-		Device PartName(5CSXFC6D6F31) Path("C:/Users/Eilon/Documents/Technion/CoursesMaterial/ElectricalLab1/project/Electrical_Lab1_Final_Project/source/blockGamev/output_files/") File("Lab1Demo.sof") MfrSpec(OpMask(1));
+		Device PartName(5CSXFC6D6F31) Path("C:/Users/Eilon/Documents/Technion/CoursesMaterial/ElectricalLab1/project/Electrical_Lab1_Final_Project/source/blockgameV/output_files/") File("Lab1Demo.sof") MfrSpec(OpMask(1));
 
 ChainEnd;
 

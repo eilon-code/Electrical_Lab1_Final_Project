@@ -17,7 +17,7 @@ module	back_ground_draw	(
 
 const int	xFrameSize	=	635;
 const int	yFrameSize	=	475;
-const int	bracketOffset =	32;
+const int	bracketOffset =	16;
 //const int   COLOR_MARTIX_SIZE  = 16*8 ; // 128 
 
 logic [2:0] redBits;
@@ -87,13 +87,13 @@ begin
 						((pixelY <= bracketOffset) && (pixelY >= (bracketOffset- bracketOffset/4))) ||
 						
 		// 2. draw four lines with "bracketOffset" offset from the border 
-						((pixelX >= (xFrameSize-bracketOffset))&&(pixelX <= (xFrameSize-(bracketOffset- bracketOffset/4)))) || 
-						((pixelY >= (yFrameSize-bracketOffset))&&(pixelY <= (yFrameSize-(bracketOffset- bracketOffset/4))))) 
+						((pixelX >= (xFrameSize-bracketOffset))&&(pixelX <= (xFrameSize-(bracketOffset- bracketOffset/4)))) /*|| 
+						((pixelY >= (yFrameSize-bracketOffset))&&(pixelY <= (yFrameSize-(bracketOffset- bracketOffset/4))))*/) 
 			begin 
 					redBits <= LIGHT_COLOR ;	
 					greenBits <= DARK_COLOR  ;	
 					blueBits <= DARK_COLOR[1:0] ;
-					 boardersDrawReq <= 	1'b1;
+					boardersDrawReq <= 	1'b1;
 					//boardersDrawReq <= 	1'b1 ; // pulse if drawing the boarders 
 			end
 	

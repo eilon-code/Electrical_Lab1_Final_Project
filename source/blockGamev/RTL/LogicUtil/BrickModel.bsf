@@ -41,15 +41,15 @@ agreement for further details.
 	(port
 		(pt 0 64)
 		(input)
-		(text "SOP" (rect 0 0 25 19)(font "Intel Clear" (font_size 8)))
-		(text "SOP" (rect 21 59 46 78)(font "Intel Clear" (font_size 8)))
+		(text "SOF" (rect 0 0 24 19)(font "Intel Clear" (font_size 8)))
+		(text "SOF" (rect 21 59 45 78)(font "Intel Clear" (font_size 8)))
 		(line (pt 0 64)(pt 16 64))
 	)
 	(port
 		(pt 0 80)
 		(input)
-		(text "load" (rect 0 0 25 19)(font "Intel Clear" (font_size 8)))
-		(text "load" (rect 21 75 46 94)(font "Intel Clear" (font_size 8)))
+		(text "loadN" (rect 0 0 35 19)(font "Intel Clear" (font_size 8)))
+		(text "loadN" (rect 21 75 56 94)(font "Intel Clear" (font_size 8)))
 		(line (pt 0 80)(pt 16 80))
 	)
 	(port
@@ -128,6 +128,20 @@ agreement for further details.
 		(text "PowerUpCode[1..0]" (rect 0 0 115 19)(font "Intel Clear" (font_size 8)))
 		(text "PowerUpCode[1..0]" (rect 176 91 291 110)(font "Intel Clear" (font_size 8)))
 		(line (pt 312 96)(pt 296 96)(line_width 3))
+	)
+	(port
+		(pt 312 112)
+		(output)
+		(text "destroyedFull" (rect 0 0 81 19)(font "Intel Clear" (font_size 8)))
+		(text "destroyedFull" (rect 210 107 291 126)(font "Intel Clear" (font_size 8)))
+		(line (pt 312 112)(pt 296 112))
+	)
+	(port
+		(pt 312 128)
+		(output)
+		(text "destroyedHalf" (rect 0 0 84 19)(font "Intel Clear" (font_size 8)))
+		(text "destroyedHalf" (rect 207 123 291 142)(font "Intel Clear" (font_size 8)))
+		(line (pt 312 128)(pt 296 128))
 	)
 	(drawing
 		(rectangle (rect 16 16 296 208))

@@ -102,7 +102,7 @@ agreement for further details.
 )
 (pin
 	(input)
-	(rect -40 656 128 672)
+	(rect -40 536 128 552)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
 	(text "clk" (rect 5 0 19 12)(font "Arial" ))
 	(pt 168 8)
@@ -118,7 +118,7 @@ agreement for further details.
 )
 (pin
 	(input)
-	(rect -40 672 128 688)
+	(rect -40 552 128 568)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
 	(text "resetN" (rect 5 0 38 12)(font "Arial" ))
 	(pt 168 8)
@@ -150,7 +150,7 @@ agreement for further details.
 )
 (pin
 	(input)
-	(rect -40 440 128 456)
+	(rect -40 376 128 392)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
 	(text "LeftX[10..0]" (rect 5 0 62 12)(font "Arial" ))
 	(pt 168 8)
@@ -166,7 +166,7 @@ agreement for further details.
 )
 (pin
 	(input)
-	(rect -40 456 128 472)
+	(rect -40 392 128 408)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
 	(text "TopY[10..0]" (rect 5 0 62 12)(font "Arial" ))
 	(pt 168 8)
@@ -182,7 +182,7 @@ agreement for further details.
 )
 (pin
 	(input)
-	(rect -40 472 128 488)
+	(rect -40 408 128 424)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
 	(text "PixelX[10..0]" (rect 5 0 66 12)(font "Arial" ))
 	(pt 168 8)
@@ -198,7 +198,7 @@ agreement for further details.
 )
 (pin
 	(input)
-	(rect -40 488 128 504)
+	(rect -40 424 128 440)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
 	(text "PixelY[10..0]" (rect 5 0 68 12)(font "Arial" ))
 	(pt 168 8)
@@ -216,7 +216,7 @@ agreement for further details.
 	(input)
 	(rect -72 88 128 104)
 	(text "INPUT" (rect 157 0 185 10)(font "Arial" (font_size 6)))
-	(text "BrickColorEnum[1..0]" (rect 5 0 111 12)(font "Arial" ))
+	(text "BrickColorEnum[1..0]" (rect 5 0 110 12)(font "Arial" ))
 	(pt 200 8)
 	(drawing
 		(line (pt 116 12)(pt 141 12))
@@ -506,7 +506,7 @@ agreement for further details.
 	)
 )
 (symbol
-	(rect 128 416 328 528)
+	(rect 128 352 328 464)
 	(text "PixelOffsetCalc" (rect 5 0 84 12)(font "Arial" ))
 	(text "inst3" (rect 8 96 30 113)(font "Intel Clear" ))
 	(port
@@ -570,7 +570,7 @@ agreement for further details.
 	)
 )
 (symbol
-	(rect 344 432 408 480)
+	(rect 344 368 408 416)
 	(text "NOR2" (rect 1 0 26 10)(font "Arial" (font_size 6)))
 	(text "inst5" (rect 3 37 25 54)(font "Intel Clear" ))
 	(port
@@ -636,7 +636,7 @@ agreement for further details.
 	)
 )
 (symbol
-	(rect 256 632 480 744)
+	(rect 256 512 480 624)
 	(text "BrickMasks" (rect 5 0 61 12)(font "Arial" ))
 	(text "inst2" (rect 8 96 30 113)(font "Intel Clear" ))
 	(port
@@ -703,7 +703,7 @@ agreement for further details.
 	(drawing
 		(rectangle (rect 16 16 208 96))
 	)
-	(annotation_block (parameter)(rect 304 720 491 758))
+	(annotation_block (parameter)(rect 304 600 491 638))
 )
 (symbol
 	(rect 128 64 368 176)
@@ -870,61 +870,6 @@ agreement for further details.
 	(pt 496 152)
 )
 (connector
-	(pt 568 696)
-	(pt 480 696)
-)
-(connector
-	(pt 568 264)
-	(pt 568 696)
-)
-(connector
-	(pt 672 712)
-	(pt 480 712)
-)
-(connector
-	(pt 672 272)
-	(pt 672 712)
-)
-(connector
-	(pt 512 680)
-	(pt 480 680)
-)
-(connector
-	(pt 512 168)
-	(pt 512 680)
-)
-(connector
-	(pt 496 664)
-	(pt 480 664)
-)
-(connector
-	(pt 496 152)
-	(pt 496 664)
-)
-(connector
-	(pt 128 664)
-	(pt 256 664)
-)
-(connector
-	(pt 128 680)
-	(pt 256 680)
-)
-(connector
-	(pt 256 696)
-	(pt 248 696)
-	(bus)
-)
-(connector
-	(pt 248 696)
-	(pt 248 568)
-	(bus)
-)
-(connector
-	(pt 248 568)
-	(pt 336 568)
-	(bus)
-)
-(connector
 	(pt 768 288)
 	(pt 488 288)
 )
@@ -937,54 +882,109 @@ agreement for further details.
 	(pt 416 296)
 )
 (connector
-	(pt 416 456)
-	(pt 408 456)
+	(pt 416 392)
+	(pt 408 392)
 )
 (connector
 	(pt 416 296)
-	(pt 416 456)
+	(pt 416 392)
 )
 (connector
-	(pt 328 464)
-	(pt 344 464)
-)
-(connector
-	(pt 328 448)
-	(pt 344 448)
-)
-(connector
-	(pt 336 480)
-	(pt 336 568)
+	(pt 336 416)
+	(pt 328 416)
 	(bus)
 )
 (connector
-	(pt 336 480)
-	(pt 328 480)
+	(pt 328 432)
+	(pt 352 432)
 	(bus)
 )
 (connector
-	(pt 328 496)
+	(pt 328 400)
+	(pt 344 400)
+)
+(connector
+	(pt 328 384)
+	(pt 344 384)
+)
+(connector
+	(pt 336 416)
+	(pt 336 480)
+	(bus)
+)
+(connector
+	(pt 352 432)
 	(pt 352 496)
 	(bus)
 )
 (connector
-	(pt 352 592)
+	(pt 568 576)
+	(pt 480 576)
+)
+(connector
+	(pt 568 264)
+	(pt 568 576)
+)
+(connector
+	(pt 672 592)
+	(pt 480 592)
+)
+(connector
+	(pt 672 272)
+	(pt 672 592)
+)
+(connector
+	(pt 512 560)
+	(pt 480 560)
+)
+(connector
+	(pt 512 168)
+	(pt 512 560)
+)
+(connector
+	(pt 496 544)
+	(pt 480 544)
+)
+(connector
+	(pt 496 152)
+	(pt 496 544)
+)
+(connector
+	(pt 128 544)
+	(pt 256 544)
+)
+(connector
+	(pt 128 560)
+	(pt 256 560)
+)
+(connector
+	(pt 256 576)
+	(pt 248 576)
+	(bus)
+)
+(connector
+	(pt 232 592)
+	(pt 256 592)
+	(bus)
+)
+(connector
+	(pt 248 480)
+	(pt 248 576)
+	(bus)
+)
+(connector
+	(pt 336 480)
+	(pt 248 480)
+	(bus)
+)
+(connector
+	(pt 232 496)
+	(pt 232 592)
+	(bus)
+)
+(connector
 	(pt 352 496)
-	(bus)
-)
-(connector
-	(pt 352 592)
-	(pt 232 592)
-	(bus)
-)
-(connector
-	(pt 232 592)
-	(pt 232 712)
-	(bus)
-)
-(connector
-	(pt 232 712)
-	(pt 256 712)
+	(pt 232 496)
 	(bus)
 )
 (junction (pt 1000 256))

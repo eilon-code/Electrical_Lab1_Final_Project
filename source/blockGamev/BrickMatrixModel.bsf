@@ -41,15 +41,15 @@ agreement for further details.
 	(port
 		(pt 0 64)
 		(input)
-		(text "SOP" (rect 0 0 18 12)(font "Arial" ))
-		(text "SOP" (rect 21 59 39 71)(font "Arial" ))
+		(text "SOF" (rect 0 0 18 12)(font "Arial" ))
+		(text "SOF" (rect 21 59 39 71)(font "Arial" ))
 		(line (pt 0 64)(pt 16 64)(line_width 1))
 	)
 	(port
 		(pt 0 80)
 		(input)
-		(text "load" (rect 0 0 15 12)(font "Arial" ))
-		(text "load" (rect 21 75 36 87)(font "Arial" ))
+		(text "loadN" (rect 0 0 22 12)(font "Arial" ))
+		(text "loadN" (rect 21 75 43 87)(font "Arial" ))
 		(line (pt 0 80)(pt 16 80)(line_width 1))
 	)
 	(port
@@ -118,25 +118,39 @@ agreement for further details.
 	(port
 		(pt 312 80)
 		(output)
-		(text "DropPowerUp[M*N-1..0]" (rect 0 0 93 12)(font "Arial" ))
-		(text "DropPowerUp[M*N-1..0]" (rect 198 75 291 87)(font "Arial" ))
+		(text "ScoreShutterFull[M*N-1..0]" (rect 0 0 101 12)(font "Arial" ))
+		(text "ScoreShutterFull[M*N-1..0]" (rect 190 75 291 87)(font "Arial" ))
 		(line (pt 312 80)(pt 296 80)(line_width 3))
 	)
 	(port
 		(pt 312 96)
 		(output)
-		(text "PowerUpCode[2*M*N-1..0]" (rect 0 0 99 12)(font "Arial" ))
-		(text "PowerUpCode[2*M*N-1..0]" (rect 192 91 291 103)(font "Arial" ))
+		(text "ScoreShutterHalf[M*N-1..0]" (rect 0 0 105 12)(font "Arial" ))
+		(text "ScoreShutterHalf[M*N-1..0]" (rect 186 91 291 103)(font "Arial" ))
 		(line (pt 312 96)(pt 296 96)(line_width 3))
+	)
+	(port
+		(pt 312 112)
+		(output)
+		(text "DropPowerUp[M*N-1..0]" (rect 0 0 93 12)(font "Arial" ))
+		(text "DropPowerUp[M*N-1..0]" (rect 198 107 291 119)(font "Arial" ))
+		(line (pt 312 112)(pt 296 112)(line_width 3))
+	)
+	(port
+		(pt 312 128)
+		(output)
+		(text "PowerUpCode[2*M*N-1..0]" (rect 0 0 99 12)(font "Arial" ))
+		(text "PowerUpCode[2*M*N-1..0]" (rect 192 123 291 135)(font "Arial" ))
+		(line (pt 312 128)(pt 296 128)(line_width 3))
 	)
 	(parameter
 		"M"
-		"4"
+		"5"
 		""
 		(type "PARAMETER_SIGNED_DEC")	)
 	(parameter
 		"N"
-		"8"
+		"7"
 		""
 		(type "PARAMETER_SIGNED_DEC")	)
 	(parameter
@@ -146,7 +160,7 @@ agreement for further details.
 		(type "PARAMETER_UNSIGNED_BIN")	)
 	(parameter
 		"STEP_Y"
-		"00000011000"
+		"00000100000"
 		""
 		(type "PARAMETER_UNSIGNED_BIN")	)
 	(drawing

@@ -41,8 +41,8 @@ agreement for further details.
 	(port
 		(pt 0 64)
 		(input)
-		(text "load" (rect 0 0 15 12)(font "Arial" ))
-		(text "load" (rect 21 59 36 71)(font "Arial" ))
+		(text "loadN" (rect 0 0 22 12)(font "Arial" ))
+		(text "loadN" (rect 21 59 43 71)(font "Arial" ))
 		(line (pt 0 64)(pt 16 64)(line_width 1))
 	)
 	(port
@@ -83,23 +83,30 @@ agreement for further details.
 	(port
 		(pt 240 64)
 		(output)
-		(text "brickStats[2..0]" (rect 0 0 59 12)(font "Arial" ))
-		(text "brickStats[2..0]" (rect 160 59 219 71)(font "Arial" ))
-		(line (pt 240 64)(pt 224 64)(line_width 3))
+		(text "resetN_FSM" (rect 0 0 53 12)(font "Arial" ))
+		(text "resetN_FSM" (rect 166 59 219 71)(font "Arial" ))
+		(line (pt 240 64)(pt 224 64)(line_width 1))
 	)
 	(port
 		(pt 240 80)
 		(output)
-		(text "leftX[10..0]" (rect 0 0 41 12)(font "Arial" ))
-		(text "leftX[10..0]" (rect 178 75 219 87)(font "Arial" ))
+		(text "brickStats[2..0]" (rect 0 0 59 12)(font "Arial" ))
+		(text "brickStats[2..0]" (rect 160 75 219 87)(font "Arial" ))
 		(line (pt 240 80)(pt 224 80)(line_width 3))
 	)
 	(port
 		(pt 240 96)
 		(output)
-		(text "topY[10..0]" (rect 0 0 42 12)(font "Arial" ))
-		(text "topY[10..0]" (rect 177 91 219 103)(font "Arial" ))
+		(text "leftX[10..0]" (rect 0 0 41 12)(font "Arial" ))
+		(text "leftX[10..0]" (rect 178 91 219 103)(font "Arial" ))
 		(line (pt 240 96)(pt 224 96)(line_width 3))
+	)
+	(port
+		(pt 240 112)
+		(output)
+		(text "topY[10..0]" (rect 0 0 42 12)(font "Arial" ))
+		(text "topY[10..0]" (rect 177 107 219 119)(font "Arial" ))
+		(line (pt 240 112)(pt 224 112)(line_width 3))
 	)
 	(drawing
 		(rectangle (rect 16 16 224 128)(line_width 1))
