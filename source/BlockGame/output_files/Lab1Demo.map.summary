@@ -1,0 +1,17 @@
+Analysis & Synthesis Status : Successful - Thu Dec 31 19:31:52 2026
+Quartus Prime Version : 17.0.0 Build 595 04/25/2017 SJ Lite Edition
+Revision Name : Lab1Demo
+Top-level Entity Name : TOP_VGA_DEMO
+Family : Cyclone V
+Logic utilization (in ALMs) : N/A
+Total registers : 1474
+Total pins : 101
+Total virtual pins : 0
+Total block memory bits : 2,606,080
+Total DSP Blocks : 5
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 1
+Total DLLs : 0

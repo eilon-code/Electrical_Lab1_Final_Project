@@ -1,0 +1,20 @@
+Fitter Status : Successful - Thu Dec 31 19:34:47 2026
+Quartus Prime Version : 17.0.0 Build 595 04/25/2017 SJ Lite Edition
+Revision Name : Lab1Demo
+Top-level Entity Name : TOP_VGA_DEMO
+Family : Cyclone V
+Device : 5CSXFC6D6F31C6
+Timing Models : Final
+Logic utilization (in ALMs) : 2,669 / 41,910 ( 6 % )
+Total registers : 1615
+Total pins : 101 / 499 ( 20 % )
+Total virtual pins : 0
+Total block memory bits : 2,606,080 / 5,662,720 ( 46 % )
+Total RAM Blocks : 343 / 553 ( 62 % )
+Total DSP Blocks : 5 / 112 ( 4 % )
+Total HSSI RX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA RX Deserializers : 0 / 9 ( 0 % )
+Total HSSI TX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA TX Serializers : 0 / 9 ( 0 % )
+Total PLLs : 1 / 15 ( 7 % )
+Total DLLs : 0 / 4 ( 0 % )
