@@ -1,2 +1,2 @@
-blockGamev/db/*
-blockGamev/incremental_db/*
+BlockGame/db/*
+BlockGame/incremental_db/*
