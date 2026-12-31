@@ -1,5 +1,5 @@
 Restore Archived Project report for Lab1Demo
-Thu Dec 31 01:36:11 2026
+Thu Dec 31 14:16:31 2026
 Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
 
 
@@ -37,7 +37,7 @@ agreement for further details.
 +-------------------------------------------------------------------------+
 ; Restore Archived Project Summary                                        ;
 +---------------------------------+---------------------------------------+
-; Restore Archived Project Status ; Successful - Thu Dec 31 01:36:11 2026 ;
+; Restore Archived Project Status ; Successful - Thu Dec 31 14:16:31 2026 ;
 ; Revision Name                   ; Lab1Demo                              ;
 ; Top-level Entity Name           ; TOP_VGA_DEMO                          ;
 ; Family                          ; Cyclone V                             ;
@@ -47,12 +47,12 @@ agreement for further details.
 +-----------------------------------+
 ; Restore Archived Project Messages ;
 +-----------------------------------+
-Info: Successfully restored 'C:/Users/Eilon/Documents/Technion/CoursesMaterial/ElectricalLab1/project/Electrical_Lab1_Final_Project/source/blockGame2.1.qar' into the 'C:/Users/Eilon/Documents/Technion/CoursesMaterial/ElectricalLab1/project/Electrical_Lab1_Final_Project/source/BlockGame/' directory
+Info: Successfully restored 'C:/Users/Eilon/Documents/Technion/CoursesMaterial/ElectricalLab1/project/Electrical_Lab1_Final_Project/source/blockgameV2.2.qar' into the 'C:/Users/Eilon/Documents/Technion/CoursesMaterial/ElectricalLab1/project/Electrical_Lab1_Final_Project/source/BlockGame/' directory
 Info: Generated report 'Lab1Demo.restore.rpt'
 Info (23030): Evaluation of Tcl script c:/intelfpga_lite/17.0/quartus/common/tcl/apps/qpm/qar.tcl was successful
 Info: Quartus Prime Shell was successful. 0 errors, 0 warnings
-    Info: Peak virtual memory: 4825 megabytes
-    Info: Processing ended: Thu Dec 31 01:36:11 2026
+    Info: Peak virtual memory: 4828 megabytes
+    Info: Processing ended: Thu Dec 31 14:16:31 2026
     Info: Elapsed time: 00:00:01
     Info: Total CPU time (on all processors): 00:00:01
 
@@ -85,7 +85,6 @@ Info: Quartus Prime Shell was successful. 0 errors, 0 warnings
 ; RTL/AUDIO/addr_counter.sv                        ;
 ; RTL/AUDIO/melody_player_1.sv                     ;
 ; RTL/AUDIO/prescaler.sv                           ;
-; RTL/AUDIO/songs.mif                              ;
 ; RTL/KEYBOARDX/TOP_KBD.bdf                        ;
 ; RTL/KEYBOARDX/keyPad_decoder.sv                  ;
 ; RTL/KEYBOARDX/random.sv                          ;
@@ -139,9 +138,6 @@ Info: Quartus Prime Shell was successful. 0 errors, 0 warnings
 ; RTL/VGA/smiley_move.sv                           ;
 ; RTL/VGA/square_Hart_object.sv                    ;
 ; RTL/VGA/square_object.sv                         ;
-; RTL/VGA_BG.mif                                   ;
-; RTL/ball.mif                                     ;
-; RTL/brick_masks32x16.mif                         ;
 ; assignment_defaults.qdf                          ;
 ; audio_codec_controller.QXP                       ;
 ; constraints/DE10_Standard_Audio.sdc              ;
@@ -151,6 +147,10 @@ Info: Quartus Prime Shell was successful. 0 errors, 0 warnings
 ; output_files/Chain2.cdf                          ;
 ; output_files/stp1.stp                            ;
 ; paddleDraw.sv                                    ;
+; rtl/audio/songs.mif                              ;
+; rtl/ball.mif                                     ;
+; rtl/brick_masks32x16.mif                         ;
+; rtl/vga_bg.mif                                   ;
 +--------------------------------------------------+
 
 

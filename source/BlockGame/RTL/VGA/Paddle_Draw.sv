@@ -19,8 +19,8 @@ module Paddle_Draw (
 					output	logic	[7:0]	 RGBout //optional color output for mux 
 );
 
-parameter  int PEDAL_HEIGHT_Y = 450; //pedal height from y=0
-parameter PEDAL_HALF_WIDTH_Y = 10; //pedal half width - difference between Y edges
+parameter  int paddle_heightY = 450; //pedal height from y=0
+parameter paddle_half_widthY = 10; //pedal half width - difference between Y edges
 parameter  logic [7:0] OBJECT_COLOR = 8'h03 ; 
 localparam logic [7:0] TRANSPARENT_ENCODING = 8'hFF ;// bitmap  representation for a transparent pixel 
 
@@ -35,8 +35,8 @@ logic insideBracket ;
 // Calculate object right  & bottom  boundaries
 assign leftX = (midX - pedalHalfLength);
 assign rightX	= (midX + pedalHalfLength);
-assign topY	= (PEDAL_HEIGHT_Y - PEDAL_HALF_WIDTH_Y);
-assign bottomY	= (PEDAL_HEIGHT_Y + PEDAL_HALF_WIDTH_Y);
+assign topY	= (paddle_heightY - paddle_half_widthY);
+assign bottomY	= (paddle_heightY + paddle_half_widthY);
 assign	insideBracket  = 	 ( (pixelX  >= leftX) &&  (pixelX < rightX) // math is made with SIGNED variables  
 						   && (pixelY  >= topY) &&  (pixelY < bottomY) )  ; // as the top left position can be negative
 		

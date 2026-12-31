@@ -18,7 +18,7 @@ module ballBitMap	(
 
 // this is the devider used to acess the right pixel 
 localparam  int OBJECT_NUMBER_OF_Y_BITS = 5;  // 2^5 = 32 
-localparam  int OBJECT_NUMBER_OF_X_BITS = 6;  // 2^6 = 64 
+localparam  int OBJECT_NUMBER_OF_X_BITS = 5;  // 2^6 = 64 
 logic	[10:0] address;
 
 localparam  logic	[10:0] OBJECT_HEIGHT_Y = 11'b1 <<  OBJECT_NUMBER_OF_Y_BITS ;
@@ -33,7 +33,7 @@ assign address = ((OBJECT_HEIGHT_Y-offsetY)*OBJECT_WIDTH_X + offsetX);
 // generating a smiley bitmap from a MIF file
 
 logic	[7:0] color;
-localparam logic [7:0] TRANSPARENT_ENCODING = 8'hFF ;// RGB value in the bitmap representing a transparent pixel 
+localparam logic [7:0] TRANSPARENT_ENCODING = 8'h00 ;// RGB value in the bitmap representing a transparent pixel 
 lpm_rom #(
     .LPM_WIDTH(8),
     .LPM_WIDTHAD(11),

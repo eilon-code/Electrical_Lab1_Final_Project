@@ -1,5 +1,5 @@
 Archive Project report for Lab1Demo
-Thu Dec 31 03:05:21 2026
+Thu Dec 31 14:32:04 2026
 Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
 
 
@@ -36,7 +36,7 @@ agreement for further details.
 +----------------------------------------------------------------+
 ; Archive Project Summary                                        ;
 +------------------------+---------------------------------------+
-; Archive Project Status ; Successful - Thu Dec 31 03:05:21 2026 ;
+; Archive Project Status ; Successful - Thu Dec 31 14:32:04 2026 ;
 ; Revision Name          ; Lab1Demo                              ;
 ; Top-level Entity Name  ; TOP_VGA_DEMO                          ;
 ; Family                 ; Cyclone V                             ;
@@ -53,14 +53,14 @@ Info: Archive will store files relative to the closest common parent directory
 Info (13213): Using common directory C:/Users/Eilon/Documents/Technion/CoursesMaterial/ElectricalLab1/project/Electrical_Lab1_Final_Project/source/BlockGame/
 Info: ----------------------------------------------------------
 Info: ----------------------------------------------------------
-Info: Generated archive 'C:/Users/Eilon/Documents/Technion/CoursesMaterial/ElectricalLab1/project/Electrical_Lab1_Final_Project/source/BlockGame/BlockGameV2.2.0.qar'
+Info: Generated archive 'C:/Users/Eilon/Documents/Technion/CoursesMaterial/ElectricalLab1/project/Electrical_Lab1_Final_Project/source/BlockGame/BlockGameV2.2.1.qar'
 Info: ----------------------------------------------------------
 Info: ----------------------------------------------------------
 Info: Generated report 'Lab1Demo.archive.rpt'
 Info (23030): Evaluation of Tcl script c:/intelfpga_lite/17.0/quartus/common/tcl/apps/qpm/qar.tcl was successful
 Info: Quartus Prime Shell was successful. 0 errors, 0 warnings
-    Info: Peak virtual memory: 4846 megabytes
-    Info: Processing ended: Thu Dec 31 03:05:21 2026
+    Info: Peak virtual memory: 4838 megabytes
+    Info: Processing ended: Thu Dec 31 14:32:04 2026
     Info: Elapsed time: 00:00:01
     Info: Total CPU time (on all processors): 00:00:01
 
@@ -89,6 +89,8 @@ Info: Quartus Prime Shell was successful. 0 errors, 0 warnings
 ; Lab1Demo.qpf                                     ;
 ; Lab1Demo.qsf                                     ;
 ; Lab1Demo_assignment_defaults.qdf                 ;
+; output_files/Chain1.cdf                          ;
+; output_files/Chain2.cdf                          ;
 ; output_files/stp1.stp                            ;
 ; paddleDraw.sv                                    ;
 ; RTL/AUDIO/addr_counter.sv                        ;

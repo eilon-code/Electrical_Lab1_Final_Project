@@ -44,7 +44,7 @@ const logic signed 	[10:0]	FIXED_POINT_MULTIPLIER = 64; // note it must be 2^n
 
 
 // movement limits 
-const int   OBJECT_WIDTH_X = 64;
+const int   OBJECT_WIDTH_X = 32;
 const int   OBJECT_HIGHT_Y = 32;
 const int	SafetyMargin   =	2;
 
@@ -115,7 +115,7 @@ begin : fsm_sync_proc
 				Xspeed  <= 0; 
 				Yspeed  <= 0; 
 				Xposition <= (paddleX - (OBJECT_WIDTH_X >> 1)) * FIXED_POINT_MULTIPLIER; 
-				Yposition <= (paddleY - OBJECT_HIGHT_Y - 1) * FIXED_POINT_MULTIPLIER; 
+				Yposition <= (paddleY - OBJECT_HIGHT_Y) * FIXED_POINT_MULTIPLIER; 
 
 				if (startOfFrame && launchBall) begin
 					Xspeed  <= INITIAL_X_SPEED; 

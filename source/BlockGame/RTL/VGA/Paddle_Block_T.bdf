@@ -248,7 +248,7 @@ agreement for further details.
 	(input)
 	(rect -272 568 -40 584)
 	(text "INPUT" (rect 189 0 217 10)(font "Arial" (font_size 6)))
-	(text "PaddleNewHalfLength[10..0]" (rect 5 0 144 17)(font "Intel Clear" ))
+	(text "PaddleNewHalfLength[10..0]" (rect 5 0 143 17)(font "Intel Clear" ))
 	(pt 232 8)
 	(drawing
 		(line (pt 148 12)(pt 173 12))
@@ -341,32 +341,6 @@ agreement for further details.
 	)
 )
 (symbol
-	(rect 312 592 472 672)
-	(text "MyConstant" (rect 5 0 65 12)(font "Arial" ))
-	(text "inst26" (rect 8 64 36 81)(font "Intel Clear" ))
-	(port
-		(pt 160 32)
-		(output)
-		(text "value[size-1..0]" (rect 0 0 75 12)(font "Arial" ))
-		(text "value[size-1..0]" (rect 76 27 151 39)(font "Arial" ))
-		(line (pt 160 32)(pt 144 32)(line_width 3))
-	)
-	(parameter
-		"size"
-		"11"
-		""
-		(type "PARAMETER_UNSIGNED_DEC")	)
-	(parameter
-		"MyValue"
-		"410"
-		""
-		(type "PARAMETER_UNSIGNED_DEC")	)
-	(drawing
-		(rectangle (rect 16 16 144 64))
-	)
-	(annotation_block (parameter)(rect 304 536 486 593))
-)
-(symbol
 	(rect 48 280 320 424)
 	(text "Paddle_Position" (rect 5 0 82 12)(font "Arial" ))
 	(text "inst18" (rect 8 128 36 145)(font "Intel Clear" ))
@@ -438,14 +412,14 @@ agreement for further details.
 	(annotation_block (parameter)(rect -56 184 318 279))
 )
 (symbol
-	(rect 824 184 1080 360)
-	(text "PaddleBitMap" (rect 5 0 71 12)(font "Arial" ))
-	(text "inst2" (rect 8 160 30 177)(font "Intel Clear" ))
+	(rect 32 448 280 624)
+	(text "Paddle_LengthTimer" (rect 5 0 104 12)(font "Arial" ))
+	(text "inst1" (rect 8 160 30 177)(font "Intel Clear" ))
 	(port
 		(pt 0 32)
 		(input)
-		(text "clk" (rect 0 0 14 12)(font "Arial" ))
-		(text "clk" (rect 21 27 35 39)(font "Arial" ))
+		(text "SOF" (rect 0 0 22 12)(font "Arial" ))
+		(text "SOF" (rect 21 27 43 39)(font "Arial" ))
 		(line (pt 0 32)(pt 16 32))
 	)
 	(port
@@ -458,59 +432,59 @@ agreement for further details.
 	(port
 		(pt 0 64)
 		(input)
-		(text "offsetX[10..0]" (rect 0 0 68 12)(font "Arial" ))
-		(text "offsetX[10..0]" (rect 21 59 89 71)(font "Arial" ))
-		(line (pt 0 64)(pt 16 64)(line_width 3))
+		(text "enableTimer" (rect 0 0 59 12)(font "Arial" ))
+		(text "enableTimer" (rect 21 59 80 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64))
 	)
 	(port
 		(pt 0 80)
 		(input)
-		(text "offsetY[10..0]" (rect 0 0 70 12)(font "Arial" ))
-		(text "offsetY[10..0]" (rect 21 75 91 87)(font "Arial" ))
-		(line (pt 0 80)(pt 16 80)(line_width 3))
+		(text "changeTimerSpeed" (rect 0 0 93 12)(font "Arial" ))
+		(text "changeTimerSpeed" (rect 21 75 114 87)(font "Arial" ))
+		(line (pt 0 80)(pt 16 80))
 	)
 	(port
 		(pt 0 96)
 		(input)
-		(text "insideRectangle" (rect 0 0 77 12)(font "Arial" ))
-		(text "insideRectangle" (rect 21 91 98 103)(font "Arial" ))
-		(line (pt 0 96)(pt 16 96))
+		(text "newTimerSpeed[5..0]" (rect 0 0 102 12)(font "Arial" ))
+		(text "newTimerSpeed[5..0]" (rect 21 91 123 103)(font "Arial" ))
+		(line (pt 0 96)(pt 16 96)(line_width 3))
 	)
 	(port
 		(pt 0 112)
 		(input)
-		(text "paddleHalfLength[10..0]" (rect 0 0 118 12)(font "Arial" ))
-		(text "paddleHalfLength[10..0]" (rect 21 107 139 119)(font "Arial" ))
-		(line (pt 0 112)(pt 16 112)(line_width 3))
+		(text "loadLength" (rect 0 0 53 12)(font "Arial" ))
+		(text "loadLength" (rect 21 107 74 119)(font "Arial" ))
+		(line (pt 0 112)(pt 16 112))
 	)
 	(port
 		(pt 0 128)
 		(input)
-		(text "paddleHalfHeight[10..0]" (rect 0 0 116 12)(font "Arial" ))
-		(text "paddleHalfHeight[10..0]" (rect 21 123 137 135)(font "Arial" ))
+		(text "newLength[10..0]" (rect 0 0 83 12)(font "Arial" ))
+		(text "newLength[10..0]" (rect 21 123 104 135)(font "Arial" ))
 		(line (pt 0 128)(pt 16 128)(line_width 3))
 	)
 	(port
-		(pt 256 32)
+		(pt 248 32)
 		(output)
-		(text "drawingRequest" (rect 0 0 77 12)(font "Arial" ))
-		(text "drawingRequest" (rect 170 27 247 39)(font "Arial" ))
-		(line (pt 256 32)(pt 240 32))
+		(text "length[10..0]" (rect 0 0 61 12)(font "Arial" ))
+		(text "length[10..0]" (rect 176 27 237 39)(font "Arial" ))
+		(line (pt 248 32)(pt 232 32)(line_width 3))
 	)
 	(port
-		(pt 256 48)
+		(pt 248 48)
 		(output)
-		(text "RGBout[7..0]" (rect 0 0 64 12)(font "Arial" ))
-		(text "RGBout[7..0]" (rect 181 43 245 55)(font "Arial" ))
-		(line (pt 256 48)(pt 240 48)(line_width 3))
+		(text "atMinimalLength" (rect 0 0 79 12)(font "Arial" ))
+		(text "atMinimalLength" (rect 161 43 240 55)(font "Arial" ))
+		(line (pt 248 48)(pt 232 48))
 	)
 	(drawing
-		(rectangle (rect 16 16 240 160))
+		(rectangle (rect 16 16 232 160))
 	)
 )
 (symbol
 	(rect 448 216 704 360)
-	(text "paddle_draw" (rect 5 0 65 12)(font "Arial" ))
+	(text "Paddle_Draw" (rect 5 0 68 12)(font "Arial" ))
 	(text "inst" (rect 8 128 25 140)(font "Arial" ))
 	(port
 		(pt 0 32)
@@ -600,12 +574,12 @@ agreement for further details.
 	(drawing
 		(rectangle (rect 16 16 240 128))
 	)
-	(annotation_block (parameter)(rect 440 136 777 212))
+	(annotation_block (parameter)(rect 440 128 777 204))
 )
 (symbol
-	(rect 520 456 680 536)
+	(rect 312 592 472 672)
 	(text "MyConstant" (rect 5 0 65 12)(font "Arial" ))
-	(text "inst27" (rect 8 64 36 81)(font "Intel Clear" ))
+	(text "inst26" (rect 8 64 36 81)(font "Intel Clear" ))
 	(port
 		(pt 160 32)
 		(output)
@@ -620,23 +594,23 @@ agreement for further details.
 		(type "PARAMETER_UNSIGNED_DEC")	)
 	(parameter
 		"MyValue"
-		"PADDLE_HALF_WIDTH_Y"
+		"PADDLE_HEIGHT_Y-PADDLE_HALF_WIDTH_Y"
 		""
 		(type "PARAMETER_UNSIGNED_DEC")	)
 	(drawing
 		(rectangle (rect 16 16 144 64))
 	)
-	(annotation_block (parameter)(rect 520 392 805 449))
+	(annotation_block (parameter)(rect 304 536 696 593))
 )
 (symbol
-	(rect 32 448 280 624)
-	(text "Paddle_LengthTimer" (rect 5 0 104 12)(font "Arial" ))
-	(text "inst1" (rect 8 160 30 177)(font "Intel Clear" ))
+	(rect 824 184 1080 328)
+	(text "PaddleBitMap" (rect 5 0 71 12)(font "Arial" ))
+	(text "inst4" (rect 8 128 30 145)(font "Intel Clear" ))
 	(port
 		(pt 0 32)
 		(input)
-		(text "SOF" (rect 0 0 22 12)(font "Arial" ))
-		(text "SOF" (rect 21 27 43 39)(font "Arial" ))
+		(text "clk" (rect 0 0 14 12)(font "Arial" ))
+		(text "clk" (rect 21 27 35 39)(font "Arial" ))
 		(line (pt 0 32)(pt 16 32))
 	)
 	(port
@@ -649,55 +623,54 @@ agreement for further details.
 	(port
 		(pt 0 64)
 		(input)
-		(text "enableTimer" (rect 0 0 59 12)(font "Arial" ))
-		(text "enableTimer" (rect 21 59 80 71)(font "Arial" ))
-		(line (pt 0 64)(pt 16 64))
+		(text "offsetX[10..0]" (rect 0 0 68 12)(font "Arial" ))
+		(text "offsetX[10..0]" (rect 21 59 89 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 3))
 	)
 	(port
 		(pt 0 80)
 		(input)
-		(text "changeTimerSpeed" (rect 0 0 93 12)(font "Arial" ))
-		(text "changeTimerSpeed" (rect 21 75 114 87)(font "Arial" ))
-		(line (pt 0 80)(pt 16 80))
+		(text "offsetY[10..0]" (rect 0 0 70 12)(font "Arial" ))
+		(text "offsetY[10..0]" (rect 21 75 91 87)(font "Arial" ))
+		(line (pt 0 80)(pt 16 80)(line_width 3))
 	)
 	(port
 		(pt 0 96)
 		(input)
-		(text "newTimerSpeed[5..0]" (rect 0 0 102 12)(font "Arial" ))
-		(text "newTimerSpeed[5..0]" (rect 21 91 123 103)(font "Arial" ))
-		(line (pt 0 96)(pt 16 96)(line_width 3))
+		(text "insideRectangle" (rect 0 0 77 12)(font "Arial" ))
+		(text "insideRectangle" (rect 21 91 98 103)(font "Arial" ))
+		(line (pt 0 96)(pt 16 96))
 	)
 	(port
 		(pt 0 112)
 		(input)
-		(text "loadLength" (rect 0 0 53 12)(font "Arial" ))
-		(text "loadLength" (rect 21 107 74 119)(font "Arial" ))
-		(line (pt 0 112)(pt 16 112))
+		(text "paddleHalfLength[10..0]" (rect 0 0 118 12)(font "Arial" ))
+		(text "paddleHalfLength[10..0]" (rect 21 107 139 119)(font "Arial" ))
+		(line (pt 0 112)(pt 16 112)(line_width 3))
 	)
 	(port
-		(pt 0 128)
-		(input)
-		(text "newLength[10..0]" (rect 0 0 83 12)(font "Arial" ))
-		(text "newLength[10..0]" (rect 21 123 104 135)(font "Arial" ))
-		(line (pt 0 128)(pt 16 128)(line_width 3))
-	)
-	(port
-		(pt 248 32)
+		(pt 256 32)
 		(output)
-		(text "length[10..0]" (rect 0 0 61 12)(font "Arial" ))
-		(text "length[10..0]" (rect 176 27 237 39)(font "Arial" ))
-		(line (pt 248 32)(pt 232 32)(line_width 3))
+		(text "drawingRequest" (rect 0 0 77 12)(font "Arial" ))
+		(text "drawingRequest" (rect 170 27 247 39)(font "Arial" ))
+		(line (pt 256 32)(pt 240 32))
 	)
 	(port
-		(pt 248 48)
+		(pt 256 48)
 		(output)
-		(text "atMinimalLength" (rect 0 0 79 12)(font "Arial" ))
-		(text "atMinimalLength" (rect 161 43 240 55)(font "Arial" ))
-		(line (pt 248 48)(pt 232 48))
+		(text "RGBout[7..0]" (rect 0 0 64 12)(font "Arial" ))
+		(text "RGBout[7..0]" (rect 181 43 245 55)(font "Arial" ))
+		(line (pt 256 48)(pt 240 48)(line_width 3))
 	)
+	(parameter
+		"paddleHalfHeight"
+		"PADDLE_HALF_WIDTH_Y"
+		""
+		(type "PARAMETER_UNSIGNED_DEC")	)
 	(drawing
-		(rectangle (rect 16 16 232 160))
+		(rectangle (rect 16 16 240 128))
 	)
+	(annotation_block (parameter)(rect 824 136 1147 174))
 )
 (connector
 	(text "startOfFrame" (rect -16 296 47 313)(font "Intel Clear" ))
@@ -877,22 +850,6 @@ agreement for further details.
 (connector
 	(pt 472 624)
 	(pt 504 624)
-	(bus)
-)
-(connector
-	(text "<<__$DEF_ALIAS1843>>" (rect 728 296 846 313)(font "Intel Clear" )(invisible))
-	(pt 824 312)
-	(pt 816 312)
-	(bus)
-)
-(connector
-	(pt 680 488)
-	(pt 816 488)
-	(bus)
-)
-(connector
-	(pt 816 488)
-	(pt 816 312)
 	(bus)
 )
 (connector
