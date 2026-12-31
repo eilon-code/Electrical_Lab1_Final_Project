@@ -1,0 +1,375 @@
+
+State Machine - |TOP_VGA_DEMO|BrickModel:inst12|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|AUDIO:inst18|melody_player_1:inst5|SM_Maestro
+Name SM_Maestro.s_ended SM_Maestro.s_gap SM_Maestro.s_playNote SM_Maestro.s_idle 
+SM_Maestro.s_idle 0 0 0 0 
+SM_Maestro.s_playNote 0 0 1 1 
+SM_Maestro.s_gap 0 1 0 1 
+SM_Maestro.s_ended 1 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[4].gen_col[6].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[4].gen_col[5].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[4].gen_col[4].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[4].gen_col[3].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[4].gen_col[2].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[4].gen_col[1].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[4].gen_col[0].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[3].gen_col[6].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[3].gen_col[5].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[3].gen_col[4].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[3].gen_col[3].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[3].gen_col[2].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[3].gen_col[1].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[3].gen_col[0].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[2].gen_col[6].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[2].gen_col[5].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[2].gen_col[4].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[2].gen_col[3].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[2].gen_col[2].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[2].gen_col[1].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[2].gen_col[0].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[1].gen_col[6].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[1].gen_col[5].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[1].gen_col[4].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[1].gen_col[3].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[1].gen_col[2].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[1].gen_col[1].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[1].gen_col[0].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[0].gen_col[6].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[0].gen_col[5].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[0].gen_col[4].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[0].gen_col[3].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[0].gen_col[2].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[0].gen_col[1].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|BrickMatrixModel:inst13|BrickModel:gen_row[0].gen_col[0].u_brick|BrickFSM:inst|state
+Name state.ST_DONE state.ST_DEMOLISHED state.ST_HAZARD_ON state.ST_HAZARD_OFF state.ST_BROKEN state.ST_FULL state.ST_INIT 
+state.ST_INIT 0 0 0 0 0 0 0 
+state.ST_FULL 0 0 0 0 0 1 1 
+state.ST_BROKEN 0 0 0 0 1 0 1 
+state.ST_HAZARD_OFF 0 0 0 1 0 0 1 
+state.ST_HAZARD_ON 0 0 1 0 0 0 1 
+state.ST_DEMOLISHED 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |TOP_VGA_DEMO|Ball_Block_T:inst20|ball_move:inst|SM_Motion
+Name SM_Motion.POSITION_CHANGE_ST SM_Motion.START_OF_FRAME_ST SM_Motion.MOVE_ST SM_Motion.IDLE_ST SM_Motion.POSITION_LIMITS_ST 
+SM_Motion.IDLE_ST 0 0 0 0 0 
+SM_Motion.MOVE_ST 0 0 1 1 0 
+SM_Motion.START_OF_FRAME_ST 0 1 0 1 0 
+SM_Motion.POSITION_CHANGE_ST 1 0 0 1 0 
+SM_Motion.POSITION_LIMITS_ST 0 0 0 1 1 
