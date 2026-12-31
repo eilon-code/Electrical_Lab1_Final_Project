@@ -261,8 +261,24 @@ agreement for further details.
 	(text "VCC" (rect 192 7 212 17)(font "Arial" (font_size 6)))
 )
 (pin
+	(input)
+	(rect -264 384 -64 400)
+	(text "INPUT" (rect 157 0 185 10)(font "Arial" (font_size 6)))
+	(text "collision_Ball_Paddle" (rect 5 0 111 17)(font "Intel Clear" ))
+	(pt 200 8)
+	(drawing
+		(line (pt 116 12)(pt 141 12))
+		(line (pt 116 4)(pt 141 4))
+		(line (pt 145 8)(pt 200 8))
+		(line (pt 116 12)(pt 116 4))
+		(line (pt 141 4)(pt 145 8))
+		(line (pt 141 12)(pt 145 8))
+	)
+	(text "VCC" (rect 160 7 180 17)(font "Arial" (font_size 6)))
+)
+(pin
 	(output)
-	(rect 1200 208 1376 224)
+	(rect 1224 224 1400 240)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "PaddleDR" (rect 90 0 139 12)(font "Arial" ))
 	(pt 0 8)
@@ -278,7 +294,7 @@ agreement for further details.
 )
 (pin
 	(output)
-	(rect 1200 224 1376 240)
+	(rect 1224 240 1400 256)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "PaddleRGB[7..0]" (rect 90 0 169 17)(font "Intel Clear" ))
 	(pt 0 8)
@@ -294,7 +310,7 @@ agreement for further details.
 )
 (pin
 	(output)
-	(rect 336 384 518 400)
+	(rect 352 384 534 400)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "paddleMidX[10..0]" (rect 90 0 176 12)(font "Arial" ))
 	(pt 0 8)
@@ -340,76 +356,21 @@ agreement for further details.
 		(line (pt 78 12)(pt 82 8))
 	)
 )
-(symbol
-	(rect 48 280 320 424)
-	(text "Paddle_Position" (rect 5 0 82 12)(font "Arial" ))
-	(text "inst18" (rect 8 128 36 145)(font "Intel Clear" ))
-	(port
-		(pt 0 32)
-		(input)
-		(text "startOfFrame" (rect 0 0 67 12)(font "Arial" ))
-		(text "startOfFrame" (rect 21 27 88 39)(font "Arial" ))
-		(line (pt 0 32)(pt 16 32))
-	)
-	(port
-		(pt 0 48)
-		(input)
-		(text "resetN" (rect 0 0 33 12)(font "Arial" ))
-		(text "resetN" (rect 21 43 54 55)(font "Arial" ))
-		(line (pt 0 48)(pt 16 48))
-	)
-	(port
-		(pt 0 64)
-		(input)
-		(text "keyPad[3..0]" (rect 0 0 63 12)(font "Arial" ))
-		(text "keyPad[3..0]" (rect 21 59 84 71)(font "Arial" ))
-		(line (pt 0 64)(pt 16 64)(line_width 3))
-	)
-	(port
-		(pt 0 80)
-		(input)
-		(text "keyPadValid" (rect 0 0 61 12)(font "Arial" ))
-		(text "keyPadValid" (rect 21 75 82 87)(font "Arial" ))
-		(line (pt 0 80)(pt 16 80))
-	)
-	(port
-		(pt 0 96)
-		(input)
-		(text "paddleHalfLength[10..0]" (rect 0 0 118 12)(font "Arial" ))
-		(text "paddleHalfLength[10..0]" (rect 21 91 139 103)(font "Arial" ))
-		(line (pt 0 96)(pt 16 96)(line_width 3))
-	)
-	(port
-		(pt 272 32)
-		(output)
-		(text "paddle_midX[10..0]" (rect 0 0 93 12)(font "Arial" ))
-		(text "paddle_midX[10..0]" (rect 173 27 266 39)(font "Arial" ))
-		(line (pt 272 32)(pt 256 32)(line_width 3))
-	)
-	(parameter
-		"paddle_startX"
-		"320"
-		""
-		(type "PARAMETER_UNSIGNED_DEC")	)
-	(parameter
-		"paddle_speed"
-		"PADDLE_SPEED"
-		""
-		(type "PARAMETER_UNSIGNED_DEC")	)
-	(parameter
-		"scaler"
-		"11"
-		""
-		(type "PARAMETER_UNSIGNED_BIN")	)
-	(parameter
-		"paddle_borderDistance"
-		"PADDLE_BORDER_DISTANCE"
-		""
-		(type "PARAMETER_UNSIGNED_DEC")	)
+(pin
+	(output)
+	(rect 360 104 575 120)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "paddle_collision_request" (rect 90 0 209 12)(font "Arial" ))
+	(pt 0 8)
 	(drawing
-		(rectangle (rect 16 16 256 128))
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
 	)
-	(annotation_block (parameter)(rect -56 184 318 279))
 )
 (symbol
 	(rect 32 448 280 624)
@@ -483,7 +444,7 @@ agreement for further details.
 	)
 )
 (symbol
-	(rect 448 216 704 360)
+	(rect 472 232 728 376)
 	(text "Paddle_Draw" (rect 5 0 68 12)(font "Arial" ))
 	(text "inst" (rect 8 128 25 140)(font "Arial" ))
 	(port
@@ -574,7 +535,7 @@ agreement for further details.
 	(drawing
 		(rectangle (rect 16 16 240 128))
 	)
-	(annotation_block (parameter)(rect 440 128 777 204))
+	(annotation_block (parameter)(rect 464 144 801 220))
 )
 (symbol
 	(rect 312 592 472 672)
@@ -603,7 +564,7 @@ agreement for further details.
 	(annotation_block (parameter)(rect 304 536 696 593))
 )
 (symbol
-	(rect 824 184 1080 328)
+	(rect 848 200 1104 344)
 	(text "PaddleBitMap" (rect 5 0 71 12)(font "Arial" ))
 	(text "inst4" (rect 8 128 30 145)(font "Intel Clear" ))
 	(port
@@ -670,7 +631,92 @@ agreement for further details.
 	(drawing
 		(rectangle (rect 16 16 240 128))
 	)
-	(annotation_block (parameter)(rect 824 136 1147 174))
+	(annotation_block (parameter)(rect 848 152 1171 190))
+)
+(symbol
+	(rect 48 280 336 424)
+	(text "Paddle_Position" (rect 5 0 82 12)(font "Arial" ))
+	(text "inst2" (rect 8 128 30 145)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "startOfFrame" (rect 0 0 67 12)(font "Arial" ))
+		(text "startOfFrame" (rect 21 27 88 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "resetN" (rect 0 0 33 12)(font "Arial" ))
+		(text "resetN" (rect 21 43 54 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "keyPad[3..0]" (rect 0 0 63 12)(font "Arial" ))
+		(text "keyPad[3..0]" (rect 21 59 84 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 3))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "keyPadValid" (rect 0 0 61 12)(font "Arial" ))
+		(text "keyPadValid" (rect 21 75 82 87)(font "Arial" ))
+		(line (pt 0 80)(pt 16 80))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "paddleHalfLength[10..0]" (rect 0 0 118 12)(font "Arial" ))
+		(text "paddleHalfLength[10..0]" (rect 21 91 139 103)(font "Arial" ))
+		(line (pt 0 96)(pt 16 96)(line_width 3))
+	)
+	(port
+		(pt 0 112)
+		(input)
+		(text "collision_ball_paddle" (rect 0 0 99 12)(font "Arial" ))
+		(text "collision_ball_paddle" (rect 21 107 120 119)(font "Arial" ))
+		(line (pt 0 112)(pt 16 112))
+	)
+	(port
+		(pt 288 32)
+		(output)
+		(text "paddle_collision_request" (rect 0 0 119 12)(font "Arial" ))
+		(text "paddle_collision_request" (rect 167 27 286 39)(font "Arial" ))
+		(line (pt 288 32)(pt 272 32))
+	)
+	(port
+		(pt 288 48)
+		(output)
+		(text "paddle_midX[10..0]" (rect 0 0 93 12)(font "Arial" ))
+		(text "paddle_midX[10..0]" (rect 189 43 282 55)(font "Arial" ))
+		(line (pt 288 48)(pt 272 48)(line_width 3))
+	)
+	(parameter
+		"paddle_startX"
+		"320"
+		""
+		(type "PARAMETER_UNSIGNED_DEC")	)
+	(parameter
+		"paddle_speed"
+		"PADDLE_SPEED"
+		""
+		(type "PARAMETER_UNSIGNED_DEC")	)
+	(parameter
+		"scaler"
+		"11"
+		""
+		(type "PARAMETER_UNSIGNED_BIN")	)
+	(parameter
+		"paddle_borderDistance"
+		"20"
+		""
+		(type "PARAMETER_UNSIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 272 128))
+	)
+	(annotation_block (parameter)(rect 48 184 354 279))
 )
 (connector
 	(text "startOfFrame" (rect -16 296 47 313)(font "Intel Clear" ))
@@ -681,28 +727,6 @@ agreement for further details.
 	(text "resetN" (rect -16 312 14 329)(font "Intel Clear" ))
 	(pt 48 328)
 	(pt -24 328)
-)
-(connector
-	(text "resetN" (rect 408 248 438 265)(font "Intel Clear" ))
-	(pt 448 264)
-	(pt 400 264)
-)
-(connector
-	(text "clk" (rect 408 232 422 249)(font "Intel Clear" ))
-	(pt 448 248)
-	(pt 400 248)
-)
-(connector
-	(text "pixelX[10..0]" (rect 384 264 443 281)(font "Intel Clear" ))
-	(pt 448 280)
-	(pt 376 280)
-	(bus)
-)
-(connector
-	(text "pixelY[10..0]" (rect 384 280 443 297)(font "Intel Clear" ))
-	(pt 448 296)
-	(pt 376 296)
-	(bus)
 )
 (connector
 	(text "keyPad[3..0]" (rect -16 328 44 345)(font "Intel Clear" ))
@@ -775,76 +799,9 @@ agreement for further details.
 	(bus)
 )
 (connector
-	(text "clk" (rect 792 200 806 217)(font "Intel Clear" ))
-	(pt 784 216)
-	(pt 824 216)
-)
-(connector
-	(text "resetN" (rect 792 216 822 233)(font "Intel Clear" ))
-	(pt 784 232)
-	(pt 824 232)
-)
-(connector
-	(pt 704 248)
-	(pt 824 248)
-	(bus)
-)
-(connector
-	(pt 704 264)
-	(pt 824 264)
-	(bus)
-)
-(connector
-	(pt 704 280)
-	(pt 824 280)
-)
-(connector
-	(text "PaddleDR" (rect 1080 192 1128 209)(font "Intel Clear" ))
-	(pt 1080 216)
-	(pt 1200 216)
-)
-(connector
-	(text "PaddleRGB[7..0]" (rect 1088 216 1167 233)(font "Intel Clear" ))
-	(pt 1080 232)
-	(pt 1200 232)
-	(bus)
-)
-(connector
-	(text "paddleHalfLength[10..0]" (rect 720 280 835 297)(font "Intel Clear" ))
-	(pt 824 296)
-	(pt 720 296)
-	(bus)
-)
-(connector
 	(text "paddleHalfLength[10..0]" (rect -61 376 54 393)(font "Intel Clear" ))
 	(pt 48 376)
 	(pt -64 376)
-	(bus)
-)
-(connector
-	(text "paddleHalfLength[10..0]" (rect 345 312 460 329)(font "Intel Clear" ))
-	(pt 344 328)
-	(pt 448 328)
-	(bus)
-)
-(connector
-	(pt 328 392)
-	(pt 336 392)
-	(bus)
-)
-(connector
-	(pt 328 312)
-	(pt 328 392)
-	(bus)
-)
-(connector
-	(pt 320 312)
-	(pt 328 312)
-	(bus)
-)
-(connector
-	(pt 328 312)
-	(pt 448 312)
 	(bus)
 )
 (connector
@@ -862,4 +819,105 @@ agreement for further details.
 	(pt 280 496)
 	(pt 304 496)
 )
-(junction (pt 328 312))
+(connector
+	(pt 344 392)
+	(pt 352 392)
+	(bus)
+)
+(connector
+	(pt 344 328)
+	(pt 344 392)
+	(bus)
+)
+(connector
+	(text "clk" (rect 816 216 830 233)(font "Intel Clear" ))
+	(pt 808 232)
+	(pt 848 232)
+)
+(connector
+	(text "resetN" (rect 816 232 846 249)(font "Intel Clear" ))
+	(pt 808 248)
+	(pt 848 248)
+)
+(connector
+	(text "paddleHalfLength[10..0]" (rect 744 296 859 313)(font "Intel Clear" ))
+	(pt 744 312)
+	(pt 848 312)
+	(bus)
+)
+(connector
+	(text "PaddleDR" (rect 1104 208 1152 225)(font "Intel Clear" ))
+	(pt 1104 232)
+	(pt 1224 232)
+)
+(connector
+	(text "PaddleRGB[7..0]" (rect 1112 232 1191 249)(font "Intel Clear" ))
+	(pt 1104 248)
+	(pt 1224 248)
+	(bus)
+)
+(connector
+	(pt 848 264)
+	(pt 728 264)
+	(bus)
+)
+(connector
+	(pt 848 280)
+	(pt 728 280)
+	(bus)
+)
+(connector
+	(pt 848 296)
+	(pt 728 296)
+)
+(connector
+	(pt 336 328)
+	(pt 344 328)
+	(bus)
+)
+(connector
+	(text "clk" (rect 432 248 446 265)(font "Intel Clear" ))
+	(pt 424 264)
+	(pt 472 264)
+)
+(connector
+	(text "resetN" (rect 432 264 462 281)(font "Intel Clear" ))
+	(pt 424 280)
+	(pt 472 280)
+)
+(connector
+	(text "pixelX[10..0]" (rect 408 280 467 297)(font "Intel Clear" ))
+	(pt 400 296)
+	(pt 472 296)
+	(bus)
+)
+(connector
+	(text "pixelY[10..0]" (rect 408 296 467 313)(font "Intel Clear" ))
+	(pt 400 312)
+	(pt 472 312)
+	(bus)
+)
+(connector
+	(pt 344 328)
+	(pt 472 328)
+	(bus)
+)
+(connector
+	(text "paddleHalfLength[10..0]" (rect 369 328 484 345)(font "Intel Clear" ))
+	(pt 368 344)
+	(pt 472 344)
+	(bus)
+)
+(connector
+	(pt 336 312)
+	(pt 360 312)
+)
+(connector
+	(pt 360 312)
+	(pt 360 112)
+)
+(connector
+	(pt 48 392)
+	(pt -64 392)
+)
+(junction (pt 344 328))

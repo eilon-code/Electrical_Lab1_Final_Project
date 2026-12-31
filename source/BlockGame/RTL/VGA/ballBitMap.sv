@@ -33,7 +33,7 @@ assign address = ((OBJECT_HEIGHT_Y-offsetY)*OBJECT_WIDTH_X + offsetX);
 // generating a smiley bitmap from a MIF file
 
 logic	[7:0] color;
-localparam logic [7:0] TRANSPARENT_ENCODING = 8'h00 ;// RGB value in the bitmap representing a transparent pixel 
+localparam logic [7:0] TRANSPARENT_ENCODING = 8'hff ;// RGB value in the bitmap representing a transparent pixel 
 lpm_rom #(
     .LPM_WIDTH(8),
     .LPM_WIDTHAD(11),

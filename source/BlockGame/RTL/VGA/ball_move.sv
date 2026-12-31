@@ -170,12 +170,11 @@ begin : fsm_sync_proc
 	
 					TOP+RIGHT, LEFT+BOTTOM, TOP+LEFT, BOTTOM+RIGHT :  // two sides - corner 
 					begin
-							 Yspeed <= 0-Yspeed ;
-		 /*if ( Yspeed > 0)
-              Yspeed <= 1-Yspeed ;
-			else 	 
-		         Yspeed <= -(1+Yspeed );	
-				          Xspeed <= 0-Xspeed ;*/
+						if ( Yspeed > 0)
+							Yspeed <= 1-Yspeed ;
+						else 	 
+							Yspeed <= -(1+Yspeed );	
+						Xspeed <= 0-Xspeed ;
 					end
 					LEFT, TOP+RIGHT+BOTTOM : // left side or cavity  
 					begin
@@ -183,7 +182,7 @@ begin : fsm_sync_proc
 							  Xspeed <= 0-Xspeed ;
 					end
 	
-					RIGHT, LEFT+BOTTOM +TOP :   // right side or cavity  
+						RIGHT, LEFT+BOTTOM +TOP :   // right side or cavity  
 					begin
 						if (Xspeed > 0) // right 
 							  Xspeed <= 0-Xspeed ;

@@ -12,19 +12,20 @@ module	game_controller	(
 			input	logic	BorderDrawingRequest,
 			input	logic	collision_request_brick,
 			input logic PaddleDrawingRequest,
+			input logic paddle_collision_request,
 			
 			output logic collision, // active in case of collision between two objects
 			output logic SingleHitPulse, // critical code, generating A single pulse in a frame 		
-			output logic collision_Ball_Brick			
+			output logic collision_Ball_Brick,
+			output logic collision_Ball_Paddle
 );
 
 logic flag ; // a semaphore to set the output only once per frame regardless of number of collisions 
 logic collision_Ball_Border;
-logic collision_Ball_Paddle;
 
 assign collision_Ball_Brick = BallDrawingRequest && collision_request_brick;
 assign collision_Ball_Border = BallDrawingRequest && BorderDrawingRequest;
-assign collision_Ball_Paddle = BallDrawingRequest && PaddleDrawingRequest;
+assign collision_Ball_Paddle = BallDrawingRequest && PaddleDrawingRequest && paddle_collision_request;
 
 assign collision = collision_Ball_Brick || collision_Ball_Border || collision_Ball_Paddle;
 

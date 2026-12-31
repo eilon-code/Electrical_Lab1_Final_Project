@@ -43,7 +43,7 @@ parameter  logic [10:0] COLOR_MATRIX_LEFT_X = 100 ;
     .LPM_WIDTH(8),
     .LPM_WIDTHAD(19),
 	 .LPM_NUMWORDS(307200),
-    .LPM_FILE("RTL/VGA_BG.mif"),
+    .LPM_FILE("RTL/background.mif"),
 	   .LPM_TYPE               ("LPM_ROM"),
       .LPM_ADDRESS_CONTROL    ("REGISTERED"), 
 		.LPM_OUTDATA            ("UNREGISTERED"), 
@@ -96,22 +96,6 @@ begin
 					boardersDrawReq <= 	1'b1;
 					//boardersDrawReq <= 	1'b1 ; // pulse if drawing the boarders 
 			end
-	
-				
-
-	// 3. draw a matrix of 16*16 rectangles with all the colors, each rectsangle 8*8 pixels  	
-   // ---------------------------------------------------------------------------------------
-		if (( pixelY > 4 ) && (pixelY < 20 ) && (pixelX >30 )&& (pixelX <542 ))
-		 begin
-		        shift_pixelX<= pixelX-11'd29;
-
-             blueBits <= shift_pixelX[8:7] ; 
-				 greenBits <= shift_pixelX[3:1] ; 
-				 redBits <= shift_pixelX[6:4];       
-				 boardersDrawReq <= 	1'b1;
-	
-				
-		 end 
 		
 		
 	BG_RGB <=  { blueBits, redBits, greenBits } ; //collect color nibbles to an 8 bit word		

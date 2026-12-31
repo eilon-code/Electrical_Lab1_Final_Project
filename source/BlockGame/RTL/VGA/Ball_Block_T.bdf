@@ -309,72 +309,6 @@ agreement for further details.
 	)
 )
 (symbol
-	(rect 1008 728 1224 808)
-	(text "AddParamSigned" (rect 5 0 88 12)(font "Arial" ))
-	(text "inst5" (rect 8 64 30 81)(font "Intel Clear" ))
-	(port
-		(pt 0 32)
-		(input)
-		(text "in_val[W-1..0]" (rect 0 0 69 12)(font "Arial" ))
-		(text "in_val[W-1..0]" (rect 21 27 90 39)(font "Arial" ))
-		(line (pt 0 32)(pt 16 32)(line_width 3))
-	)
-	(port
-		(pt 216 32)
-		(output)
-		(text "out_val[W-1..0]" (rect 0 0 76 12)(font "Arial" ))
-		(text "out_val[W-1..0]" (rect 131 27 207 39)(font "Arial" ))
-		(line (pt 216 32)(pt 200 32)(line_width 3))
-	)
-	(parameter
-		"W"
-		"11"
-		""
-		(type "PARAMETER_SIGNED_DEC")	)
-	(parameter
-		"ADD_VAL"
-		"32"
-		""
-		(type "PARAMETER_SIGNED_DEC")	)
-	(drawing
-		(rectangle (rect 16 16 200 64))
-	)
-	(annotation_block (parameter)(rect 1024 664 1193 721))
-)
-(symbol
-	(rect 1008 816 1224 896)
-	(text "AddParamSigned" (rect 5 0 88 12)(font "Arial" ))
-	(text "inst7" (rect 8 64 30 81)(font "Intel Clear" ))
-	(port
-		(pt 0 32)
-		(input)
-		(text "in_val[W-1..0]" (rect 0 0 69 12)(font "Arial" ))
-		(text "in_val[W-1..0]" (rect 21 27 90 39)(font "Arial" ))
-		(line (pt 0 32)(pt 16 32)(line_width 3))
-	)
-	(port
-		(pt 216 32)
-		(output)
-		(text "out_val[W-1..0]" (rect 0 0 76 12)(font "Arial" ))
-		(text "out_val[W-1..0]" (rect 131 27 207 39)(font "Arial" ))
-		(line (pt 216 32)(pt 200 32)(line_width 3))
-	)
-	(parameter
-		"W"
-		"11"
-		""
-		(type "PARAMETER_SIGNED_DEC")	)
-	(parameter
-		"ADD_VAL"
-		"16"
-		""
-		(type "PARAMETER_SIGNED_DEC")	)
-	(drawing
-		(rectangle (rect 16 16 200 64))
-	)
-	(annotation_block (parameter)(rect 1040 888 1209 945))
-)
-(symbol
 	(rect 1256 344 1496 488)
 	(text "ballBitMap" (rect 5 0 54 12)(font "Arial" ))
 	(text "inst1" (rect 8 128 30 145)(font "Intel Clear" ))
@@ -555,6 +489,72 @@ agreement for further details.
 		(rectangle (rect 16 16 216 192))
 	)
 	(annotation_block (parameter)(rect 536 320 793 434))
+)
+(symbol
+	(rect 1008 728 1224 808)
+	(text "AddParamSigned" (rect 5 0 88 12)(font "Arial" ))
+	(text "inst5" (rect 8 64 30 81)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "in_val[W-1..0]" (rect 0 0 69 12)(font "Arial" ))
+		(text "in_val[W-1..0]" (rect 21 27 90 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 216 32)
+		(output)
+		(text "out_val[W-1..0]" (rect 0 0 76 12)(font "Arial" ))
+		(text "out_val[W-1..0]" (rect 131 27 207 39)(font "Arial" ))
+		(line (pt 216 32)(pt 200 32)(line_width 3))
+	)
+	(parameter
+		"W"
+		"11"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(parameter
+		"ADD_VAL"
+		"16"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 200 64))
+	)
+	(annotation_block (parameter)(rect 1024 664 1193 721))
+)
+(symbol
+	(rect 1008 816 1224 896)
+	(text "AddParamSigned" (rect 5 0 88 12)(font "Arial" ))
+	(text "inst7" (rect 8 64 30 81)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "in_val[W-1..0]" (rect 0 0 69 12)(font "Arial" ))
+		(text "in_val[W-1..0]" (rect 21 27 90 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 216 32)
+		(output)
+		(text "out_val[W-1..0]" (rect 0 0 76 12)(font "Arial" ))
+		(text "out_val[W-1..0]" (rect 131 27 207 39)(font "Arial" ))
+		(line (pt 216 32)(pt 200 32)(line_width 3))
+	)
+	(parameter
+		"W"
+		"11"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(parameter
+		"ADD_VAL"
+		"16"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 200 64))
+	)
+	(annotation_block (parameter)(rect 1040 888 1209 945))
 )
 (symbol
 	(rect 936 376 1160 520)
